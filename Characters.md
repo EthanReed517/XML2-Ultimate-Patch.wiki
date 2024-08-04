@@ -4,6 +4,7 @@ This page covers all operations related to characters in the XML2 Ultimate Patch
 * If updating an existing character, follow "Setting Up a `compileInfo.xml` File" (if needed) and "Modifying Character Files."
 * After making any changes to a character, follow "Updating Character Files."
 * If compiling an individual character mod for release, follow "Compiling Individual Characters."
+For examples on all of these operation types, see the page [Characters - Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Examples).
 
 # Setting Up Character Folders
 The compiler has built-in functionality to set up a character folder for you. This is only needed when first setting up a new character. If a character already has a folder, this step can be skipped.
