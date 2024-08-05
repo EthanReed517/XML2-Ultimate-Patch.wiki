@@ -44,7 +44,53 @@ Cyclops already has a character set up for the X2UP, but this example is going t
    ![](https://a.l3n.co/i/SecZrQ.png)
    16. The last message will state that the character doesn't have a `compileInfo.xml` file and that it will be created next. I press Enter to proceed.
    ![](https://a.l3n.co/i/Sec1ik.png)
-3. With the files uploaded, 
+3. With the files uploaded, the compileInfo.xml file can now be set up.
+   1. The first question is which consoles the character is on. This question was already asked before, but it was easiest to ask it again to ensure that nothing was missed. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+   ![](https://a.l3n.co/i/SecdPi.png)
+   2. Next, I'll be asked mod Cyclops is a part of. Cyclops is in the X2UP and the AXE. However, these menu options are separate. This is because the X2UP is required for the AXE, and Cyclops's files will be in the X2UP already, so it's redundant to have him be in the AXE as well. His herostat can still be set up in the AXE when the herostat files are set up. As such, I'll pick the X2UP. 
+   ![](https://c.l3n.co/i/Secmd9.png)
+   3. Next, I'll be asked about various basic information about Cyclops.
+     * Cyclops's internal name is "cyclops."
+     * The name of Cyclops's herostat entry will be "Cyclops," since that's his character name and how the users will identify him.
+     * Cyclops's powerstyle file is called "ps_cyclops."
+     * Cyclops's talents entry is called "cyclops."
+     * Cyclops's effects folder is called "cyclop."
+     * Cyclops's sound file is called "cyclop."
+     * Cyclops does have a comic cover, and it's called "cyclops_cov"
+   ![](https://a.l3n.co/i/Sec3av.png)
+   4. Next, I'll be asked about skins. Cyclops's skins are 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, and 0109. All 9 are in his herostat. 
+   ![](https://b.l3n.co/i/SecndF.png)
+   5. Cyclops has 3 loading screens: 0101, 0102, and 0103.
+   ![](https://a.l3n.co/i/SecvM3.png)
+   6. I'll next be asked about skin-specific files.
+     * Cyclops has a skin-specific file: his visor bolton. I type Y for Yes because he does. 
+     ![](https://c.l3n.co/i/SecNtM.png)
+     * I enter the full path to the main skin-specific file, including folders and file extensions: `models\bolton\cyclops_visor.igb`. This is the file that will be used on the PC build for all skins and for the main skin on consoles.
+     ![](https://b.l3n.co/i/SecfPa.png)
+     * For each remaining skin, I just enter the file name, without folders or file extensions. 
+     ![](https://c.l3n.co/i/SecUje.png)
+     * Cyclops has no other skin-specific files, so I type N for No when I'm asked if there are any others. 
+     ![](https://b.l3n.co/i/Seccqk.png)
+   7. I'll next be asked if Cyclops has any files that aren't modified and can be excluded from the PC build. 
+     * Cyclops does, so I'll type Y for Yes. 
+     ![](https://a.l3n.co/i/SeXKok.png)
+     * I'll enter the full path to each file, including folders and extensions. Cyclops has two: his animations (`actors\01_cyclops.igb`) and his trap model (`models\powers\cyclops_pylon.igb`). Between the first and second file, I'll type Y for Yes to go to the second one.
+     ![](https://c.l3n.co/i/SeX72x.png)
+     * After the last one, I'll type N for No, since he has no other unmodified files.
+     ![](https://a.l3n.co/i/SeXOJH.png)
+   8. I'll be asked if Cyclops shares any files with an NPC.
+     * Cyclops does share files with one NPC: Simple Cyclops (cyclopssimple), his hub NPC variant. He does have two other NPC variants (Sinister Cyclops/sin_cyc and MoCap Cyclops/cyclops_mc), but they don't have any shared files with the playable version of Cyclops.
+     ![](https://a.l3n.co/i/Sebf9k.png)
+     * The NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     ![](https://b.l3n.co/i/SebUGH.png)
+     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file.
+     ![](https://c.l3n.co/i/SebwXK.png)
+     * After the last file, I'll type N for No, because there are no other files shared with this NPC.
+     ![](https://c.l3n.co/i/Sew29o.png)
+     * Then, I'll type N for No again, because Cyclops doesn't share files with any other NPCs.
+     ![](https://a.l3n.co/i/SewAa2.png)
+   9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. The process is now complete!
+   ![](https://c.l3n.co/i/Sewcq7.png)
 
 </details>
 
