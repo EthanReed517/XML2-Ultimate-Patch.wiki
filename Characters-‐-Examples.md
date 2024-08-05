@@ -133,7 +133,11 @@ This example will use the newly extracted Cyclops files from "Setting Up a New C
 <details>
 <summary>Expand to see steps</summary>
 
-Coming soon!
+After setting up a new character from console assets, there are several things that can be taken care of to get the character ready for release.
+1. First, many files can be moved around to get them in the right spot and minimize duplicates.
+   1. First, there will be files for all packages in all of the console mods. They should theoretically be all the same for each console, and only the ones for the first skin are needed. I'll copy `cyclops_0101.fb.xml`, `cyclops_0101_nc.fb.xml`, and `cyclops_xml.fb.xml` from the `2. Default Assets - GameCube` folder and move them out to the main `Cyclops` folder, and delete all the other `.fb.xml` files.
+   ![](https://c.l3n.co/i/Sn2anb.png)
+2. Next, the files can be developed for release.
 
 </details>
 
