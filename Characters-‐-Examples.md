@@ -2,10 +2,11 @@ This page contains examples of different types of character operations for the X
 
 # Setting Up a New Character
 ## Cyclops (Example with Console Assets)
+Cyclops already has a character set up for the X2UP, and all default characters have already been set up, but this example is going to use him to explain how a new character would be set up from console assets if that's ever needed.
+
 <details>
 <summary>Expand to see steps</summary>
 
-Cyclops already has a character set up for the X2UP, but this example is going to use him to explain how a new character would be set up from console assets.
 1. First, prepare the files for upload.
    1. To begin, create a temporary folder where the console assets can be stored. I'll call it `Cyclops - Console Assets`, although the name doesn't really matter. Create a sub-folder for each console.
    ![](https://c.l3n.co/i/SeFYo3.png)
@@ -95,6 +96,8 @@ Cyclops already has a character set up for the X2UP, but this example is going t
 </details>
 
 ## Captain America (Example without Console Assets)
+Captain America has already been set up as a character in the X2UP, but this guide will use him as an example to show how to set up a brand new character with no existing console assets.
+
 <details>
 <summary>Expand to see steps</summary>
 
@@ -104,6 +107,8 @@ Coming soon!
 
 # Converting a Character from the Old X2UP Compiler Format
 ## Cyclops
+Cyclops was previously set up in the X2UP when the old compiler format was used. These steps will show how to convert him to work in the new format.
+
 <details>
 <summary>Expand to see steps</summary>
 
@@ -112,7 +117,19 @@ Coming soon!
 </details>
 
 # Modifying a Character
+## Captain America (Developing from Scratch)
+This example will show how to work on a character from scratch after their folder has been set up, if they have no console assets available. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Captain America will be used for this example.
+
+<details>
+<summary>Expand to see steps</summary>
+
+Coming soon!
+
+</details>
+
 ## Cyclops (Reconfiguring Freshly Extracted Console Assets)
+This example will use the newly extracted Cyclops files from "Setting Up a New Character/Cyclops (Example with Console Assets)" to show how a newly extracted character could be modified to be release-ready for the X2UP.
+
 <details>
 <summary>Expand to see steps</summary>
 
@@ -121,14 +138,8 @@ Coming soon!
 </details>
 
 ## Cyclops (Modifying X2UP Files)
-<details>
-<summary>Expand to see steps</summary>
+This example will show how to modify a character that's already ready to release but needs something changed. Cyclops's files will be used for an example.
 
-Coming soon!
-
-</details>
-
-## Captain America (Developing from Scratch)
 <details>
 <summary>Expand to see steps</summary>
 
@@ -138,6 +149,8 @@ Coming soon!
 
 # Compiling a Character for Individual Release
 ## Captain America
+This example will show how an individual character can be compiled for release. Captain America will be used for this example.
+
 <details>
 <summary>Expand to see steps</summary>
 
