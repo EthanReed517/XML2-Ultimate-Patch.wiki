@@ -133,11 +133,51 @@ This example will use the newly extracted Cyclops files from "Setting Up a New C
 <details>
 <summary>Expand to see steps</summary>
 
-After setting up a new character from console assets, there are several things that can be taken care of to get the character ready for release.
-1. First, many files can be moved around to get them in the right spot and minimize duplicates.
-   1. First, there will be files for all packages in all of the console mods. They should theoretically be all the same for each console, and only the ones for the first skin are needed. I'll copy `cyclops_0101.fb.xml`, `cyclops_0101_nc.fb.xml`, and `cyclops_xml.fb.xml` from the `2. Default Assets - GameCube` folder and move them out to the main `Cyclops` folder, and delete all the other `.fb.xml` files.
-   ![](https://c.l3n.co/i/Sn2anb.png)
-2. Next, the files can be developed for release.
+After setting up a new character from console assets, there are several things that can be taken care of. Many files can be rearranged to omit duplicates, and some other files can be removed to make room for new custom assets.
+1. First, there will be files for all packages in all of the console mods. They should theoretically be all the same for each console, and only the ones for the first skin are needed. I'll copy `cyclops_0101.fb.xml`, `cyclops_0101_nc.fb.xml`, and `cyclops_xml.fb.xml` from the `2. Default Assets - GameCube` folder and move them out to the main `Cyclops` folder, and delete all the other `.fb.xml` files.
+![](https://c.l3n.co/i/Sn2anb.png)
+2. Next, the animations can be moved. One animation can be used for all 5 consoles, so only one set is needed. PSP animations won't be compatible with other consoles, but other console animations will be compatible with the PSP. The PC animations are the best choice, but the GameCube, PS2, or Xbox will work as well. Since Cyclops has PC animations, I'll take the animations (`01_cyclops.igb`) from `2. Default Assets - PC\actors` and move them to `1. Base Assets\actors`, and I'll delete all the others. 
+3. Cyclops is getting all new custom skins, HUDs, 3D heads, and icons, so I'll delete the old versions from all the `2. Default Assets` folders. I'll add the new files later. If I was keeping any of those files, I could rearrange them as needed.
+   * The PC, PS2, and Xbox versions will use the same skins, HUDs, and 3D heads, so those skins will go in `1. Base Assets`. The GameCube and PSP will have unique versions of these assets, so their visuals will be in their respective `2. Default Assets` folders.
+   * All consoles except for PSP will share icons, so those will go in `1. Base Assets`, and the PSP will have unique ones in `2. Default Assets - PSP`.
+4. As an X2UP character, all of Cyclops's effect textures will be in the permanent package. `ripple.igb` is not in permanent, so I will move that there.
+   * The PC and Xbox use the same version of effect textures, so those will be the `1. Base Assets` version. The GameCube, PS2, and PSP each will have their own unique versions in their respective `2. Default Assets` folders.
+5. Cyclops's power model, `models\powers\cyclops_pylon.igb`, is the same for the PC and Xbox, but unique for the other consoles. So I'll move this file from `2. Default Assets - PC` to `1. Base Assets`, and then delete it from `2. Default Assets - Xbox`. The file will stay as-is for the GameCube, PS2, and PSP. 
+6. The file distribution will now be as follows:
+   * `1. Base Assets`: animations, data files, PC/Xbox version of the power model.
+     * Main skins, HUDs, 3D heads, icons, the CSP, comic cover, loading screens, and the visor boltons will be added here later.
+   * `2. Default Assets - GameCube`: GameCube version of the power model.
+     * GameCube versions of the skins, HUDs, 3D heads, comic cover, loading screens and the visor boltons will be added here later.
+   * `2. Default Assets - PC`: PC packages.
+   * `2. Default Assets - PS2`: PS2 version of the power model.
+     * PS2 versions of the comic cover and loading screens will be added here later.
+   * `2. Default Assets - PSP`: PSP version of the power model.
+     * PSP versions of the skins, HUDs, 3D heads, icons, the CSP, comic cover, loading screens, and the visor boltons will be added here.
+   * `2. Default Assets - Xbox`: No files.
+
+After rearranging the files, the new X2UP files can be uploaded.
+1. First, I'll add the new skins.
+   * The skins that are compatible with the PC, PS2, and Xbox will go in `1. Base Assets\actors`.
+   * The skins that are compatible with the GameCube will go in `2. Default Assets - GameCube\actors`.
+   * The skins that are compatible with the PSP will go in `2. Default Assets - PSP\actors`.
+2. Next, I'll add the new HUDs.
+   * The HUDs that are compatible with the PC, GameCube, PS2, and Xbox will go in `1. Base Assets\hud`.
+   * The HUDs that are compatible with the PSP will go in `2. Default Assets - PSP\hud`.
+3. Next, I'll add the new 3D heads.
+   * The 3D heads that are compatible with the PC, PS2, and Xbox will go in `1. Base Assets\ui\hud\characters`.
+   * The 3D heads that are compatible with the GameCube will go in `2. Default Assets - GameCube\ui\hud\characters`.
+   * The 3D heads that are compatible with the PSP will go in `2. Default Assets - PSP\ui\hud\characters`.
+4. Next, I'll add the visor boltons.
+   * The visor boltons that are compatible with the PC, PS2, and Xbox will go in `1. Base Assets\models\bolton`.
+   * The visor boltons that are compatible with the GameCube will go in `2. Default Assets - GameCube\models\bolton`.
+   * The visor boltons that are compatible with the PSP will go in `2. Default Assets - PSP\models\bolton`.
+5. Next, I'll add the CSP.
+6. Next, I'll add the loading screens.
+7. Next, I'll add the comic cover.
+8. Next, I'll add the updated powerstyle, talents, and entities.
+9. Next, I'll add the updated effects.
+10. Next, I'll fill out the data entries.
+11. Finally, I'll add the bonus content.
 
 </details>
 
