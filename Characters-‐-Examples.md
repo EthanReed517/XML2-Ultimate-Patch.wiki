@@ -112,7 +112,93 @@ Cyclops was previously set up in the X2UP when the old compiler format was used.
 <details>
 <summary>Expand to see steps</summary>
 
-Coming soon!
+1. Cyclops already has a character folder, so there's no need to use the feature to set up a new character folder. Instead, start `projectCompiler.exe` and go to "Set up a compileInfo.xml file."
+2. Cyclops is a playable character, so pick the "Playable Character" option.
+3. Navigate though the list to Cyclops's name, and then pick him. The program will state that there isn't a compileInfo.xml file for Cyclops, and that you will be walked through the creation process.
+   1. The first question is which consoles the character is on. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+   ![](https://a.l3n.co/i/SecdPi.png)
+   2. Next, I'll be asked mod Cyclops is a part of. Cyclops is in the X2UP and the AXE. However, these menu options are separate. This is because the X2UP is required for the AXE, and Cyclops's files will be in the X2UP already, so it's redundant to have him be in the AXE as well. His herostat can still be set up in the AXE when the herostat files are set up. As such, I'll pick the X2UP. 
+   ![](https://c.l3n.co/i/Secmd9.png)
+   3. Next, I'll be asked about various basic information about Cyclops.
+     * Cyclops's internal name is "cyclops."
+     * The name of Cyclops's herostat entry will be "Cyclops," since that's his character name and how the users will identify him.
+     * Cyclops's powerstyle file is called "ps_cyclops."
+     * Cyclops's talents entry is called "cyclops."
+     * Cyclops's effects folder is called "cyclop."
+     * Cyclops's sound file is called "cyclop."
+     * Cyclops does have a comic cover, and it's called "cyclops_cov"
+   ![](https://a.l3n.co/i/Sec3av.png)
+   4. Next, I'll be asked about skins. Cyclops's skins are 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, and 0109. All 9 are in his herostat. 
+   ![](https://b.l3n.co/i/SecndF.png)
+   5. Cyclops has 3 loading screens: 0101, 0102, and 0103.
+   ![](https://a.l3n.co/i/SecvM3.png)
+   6. I'll next be asked about skin-specific files.
+     * Cyclops has a skin-specific file: his visor bolton. I type Y for Yes because he does. 
+     ![](https://c.l3n.co/i/SecNtM.png)
+     * I enter the full path to the main skin-specific file, including folders and file extensions: `models\bolton\cyclops_visor.igb`. This is the file that will be used on the PC build for all skins and for the main skin on consoles.
+     ![](https://b.l3n.co/i/SecfPa.png)
+     * For each remaining skin, I just enter the file name, without folders or file extensions. 
+     ![](https://c.l3n.co/i/SecUje.png)
+     * Cyclops has no other skin-specific files, so I type N for No when I'm asked if there are any others. 
+     ![](https://b.l3n.co/i/Seccqk.png)
+   7. I'll next be asked if Cyclops has any files that aren't modified and can be excluded from the PC build. 
+     * Cyclops does, so I'll type Y for Yes. 
+     ![](https://a.l3n.co/i/SeXKok.png)
+     * I'll enter the full path to each file, including folders and extensions. Cyclops has two: his animations (`actors\01_cyclops.igb`) and his trap model (`models\powers\cyclops_pylon.igb`). Between the first and second file, I'll type Y for Yes to go to the second one.
+     ![](https://c.l3n.co/i/SeX72x.png)
+     * After the last one, I'll type N for No, since he has no other unmodified files.
+     ![](https://a.l3n.co/i/SeXOJH.png)
+   8. I'll be asked if Cyclops shares any files with an NPC.
+     * Cyclops does share files with one NPC: Simple Cyclops (cyclopssimple), his hub NPC variant. He does have two other NPC variants (Sinister Cyclops/sin_cyc and MoCap Cyclops/cyclops_mc), but they don't have any shared files with the playable version of Cyclops.
+     ![](https://a.l3n.co/i/Sebf9k.png)
+     * The NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     ![](https://b.l3n.co/i/SebUGH.png)
+     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file.
+     ![](https://c.l3n.co/i/SebwXK.png)
+     * After the last file, I'll type N for No, because there are no other files shared with this NPC.
+     ![](https://c.l3n.co/i/Sew29o.png)
+     * Then, I'll type N for No again, because Cyclops doesn't share files with any other NPCs.
+     ![](https://a.l3n.co/i/SewAa2.png)
+   9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. 
+4. However, Cyclops has some old format files from the old compiler. The program will automatically detect these and help you resolve them.
+   1. First, I'll be asked about the old compiler files: `compile.bat`, `compile.ini`, `PCUnmodified.cfg`, `specialCompile.bat`, `update.bat`, `updateMaps.cfg`, and the `0. Simple Compilers` folder. For each, I'll be asked to confirm if they can be removed. None of them are needed anymore, so I'll type Y for Yes on all of them.
+   2. Next, I'll be asked about the old .fb.cfg files. 
+     * The program now uses the Raven-Formats FB tools, which use .xml files to define the packages. The program will help you reconfigure them.
+     * The program can detect between playable character and NPC packages based on whether or not the character's internal name is in the package name.
+     * If a character package is detected, you'll simply be asked whether or not you want the package to be reconfigured. Since all of Cyclops's character packages are still needed, I'll choose the option for this each time. The alternative is to ignore it, which is not recommended.
+     * If an NPC package is detected, you'll have the option to reconfigure it and send it to an NPC folder, delete it, or ignore it. Reconfiguring is recommended, since the packages are still needed. After picking to reconfigure, you'll be given the option to enter the name of an NPC folder. For each of Cyclops's NPCs, I'll pick a descriptive name. For CyclopsSimple, I'll put "Simple Cyclops", which also lines up with the NPC folder name I entered into his `compileInfo.xml` file. For Cyclops_MC, I'll put "MoCap Cyclops." For Sin_Cyc, I'll put "Sinister Cyclops."
+   3. Lastly, I'll be asked about renaming Cyclops's data files. This is necessary so that the compiler will recognize the files. 
+     * For the playable character data entries, it's a simple yes or no question. I'll pick yes for all of them.
+     * For npcstat entries, I'll be given the option to pick an NPC folder to send the entry to after renaming it. I'll pick the relevant folders from before: "Simple Cyclops" for CyclopsSimple, "MoCap Cyclops" for Cyclops_MC, and "Sinister Cyclops" for Sin_Cyc.
+5. Once the compiler operations are done, I can close `projectCompiler.exe`.
+6. Next, I'll delete any animation files from `2. Default Assets - PSP\actors`, since we now know that the PSP can use the same animations as all other consoles.
+7. Additionally, I'll delete all packages from `2. Default Assets - PC\packages\generated\characters`, since they'll be remade automatically in the updated format when I run the updater. This will also clear out the NPC packages, which will be separately updated in their NPC folders. 
+7. Finally, all that's left is to move NPC files to their respective NPC folders. 
+   * I moved the following files from `1. Playable Characters\Cyclops` to `2. NPCs\MoCap Cyclops`:
+     * `1. Base Assets\actors\200_cyclops.igb`
+     * `1. Base Assets\actors\20012.igb`
+     * If it existed, `2. Default Assets - GameCube\actors\20012.igb`.
+     * `2. Default Assets - PSP\actors\20012.igb`
+   * I moved the following files from `1. Playable Characters\Cyclops` to `2. NPCs\Simple Cyclops`:
+     * `1. Base Assets\actors\128_civilian_male.igb`.
+     * All other files (skin, HUD, and 3D head) will be copied over when the updater is run, since they're the files that are shared between the playable character and NPC.
+   * I moved the following files from `1. Playable Characters\Cyclops` to `2. NPCs\Sinister Cyclops`:
+     * `1. Base Assets\actors\01_sin_cyclops.igb`
+     * `1. Base Assets\actors\0100.igb`
+     * `1. Base Assets\data\powerstyles\ps_sin_cyclops.xmlb.json`
+     * All files in `1. Base Assets\effects\char\sincyc`
+     * `1. Base Assets\hud\hud_head_0100.igb`
+     * `1. Base Assets\ui\hud\characters\0100.igb`
+     * If it existed, `2. Default Assets - GameCube\actors\0100.igb`
+     * If it existed, `2. Default Assets - GameCube\hud\hud_head_0100.igb`
+     * If it existed, `2. Default Assets - GameCube\ui\hud\characters\0100.igb`
+     * `2. Default Assets - PSP\actors\0100.igb`
+     * `2. Default Assets - PSP\hud\hud_head_0100.igb`
+     * `2. Default Assets - PSP\ui\hud\characters\0100.igb`
+
+Once the files are all set up, they can be updated accordingly.
+1. Start `projectCompiler.exe` and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well. 
 
 </details>
 
@@ -155,7 +241,7 @@ After setting up a new character from console assets, there are several things t
      * PSP versions of the skins, HUDs, 3D heads, icons, the CSP, comic cover, loading screens, and the visor boltons will be added here.
    * `2. Default Assets - Xbox`: No files.
 
-After rearranging the files, the new X2UP files can be uploaded.
+After rearranging the files, the new X2UP files can be uploaded. For a new character, this would all happen gradually as the files are developed. Since Cyclops has these files available already, I'll upload them simultaneously.
 1. First, I'll add the new skins.
    * The skins that are compatible with the PC, PS2, and Xbox will go in `1. Base Assets\actors`.
    * The skins that are compatible with the GameCube will go in `2. Default Assets - GameCube\actors`.
@@ -172,12 +258,38 @@ After rearranging the files, the new X2UP files can be uploaded.
    * The visor boltons that are compatible with the GameCube will go in `2. Default Assets - GameCube\models\bolton`.
    * The visor boltons that are compatible with the PSP will go in `2. Default Assets - PSP\models\bolton`.
 5. Next, I'll add the CSP.
+   * The CSP that is compatible with the PC, GameCube, PS2, and Xbox will go in `1. Base Assets\ui\models\characters`.
+   * The CSPs that are compatible with the PSP will go in `2. Default Assets - PSP\ui\models\characters`.
 6. Next, I'll add the loading screens.
+   * The loading screens that are compatible with the PC and Xbox will go in `1. Base Assets\textures\loading`.
+   * The loading screens that are compatible with the GameCube will go in `2. Default Assets - GameCube\textures\loading`.
+   * The loading screens that are compatible with the PS2 will go in `2. Default Assets - PS2\textures\loading`.
+   * The loading screens that are compatible with the PSP will go in `2. Default Assets - PSP\textures\loading`.
 7. Next, I'll add the comic cover.
+   * The comic covers that are compatible with the PC and Xbox will go in `1. Base Assets\textures\comic`.
+   * The comic covers that are compatible with the GameCube will go in `2. Default Assets - GameCube\textures\comic`.
+   * The comic covers that are compatible with the PS2 will go in `2. Default Assets - PS2\textures\comic`.
+   * The comic covers that are compatible with the PSP will go in `2. Default Assets - PSP\textures\comic`.
 8. Next, I'll add the updated powerstyle, talents, and entities.
+   * All data files go in their respective folders in `1. Base Assets\data`. They'll be decompiled to Raven-Formats .json format.
 9. Next, I'll add the updated effects.
+   * All effects files go in Cyclops's effects folder in `1. Base Assets\effects\charcyclop`. They'll be decompiled to Raven-Formats .json format.
 10. Next, I'll fill out the data entries.
-11. Finally, I'll add the bonus content.
+11. Next, I'll add the bonus content.
+   * If the bonus content is compatible with multiple consoles, it can go in the `1. Base Assets` folder in a folder called `2. Bonus (bonus content type)`, depending on what the bonus content type is.
+   * If the bonus content is compatible with only one console, it can go in that console's respective `2. Default Assets - (console)` folder, in a folder called `2. Bonus (bonus content type)`, depending on what the bonus content type is.
+12. Lastly, I'll reconfigure the packages to work with the new files.
+   * The main package, `cyclops_0101.fb.xml`, will contain the animation file, skin file, talents, entities, HUD, power models, both icon files, and the 3D head.
+     * If Cyclops was a non-X2UP character, any effect textures that were not in the permanent package would be listed here. He doesn't, so there's nothing to add.
+     * If Cyclops had a skin swap power, it would also be listed, but he doesn't, so there's nothing to add.
+   * The _nc package, `cyclops_0101_nc.fb.xml`, will contain the animation file, skin file, talents, HUD, both icon files, and the 3D head.
+     * If Cyclops had any models used in the character select screen, they could be added here. He doesn't, so there's nothing to add.
+     * If Cyclops was a non-X2UP character and had menu effect(s) with texture(s) not found in the permanent package, the texture(s) could be added here.
+   * The _xml package, `cyclops_xml.fb.xml`, will contain the talents file and the entities file.
+
+Once the files are all set up, they can be updated accordingly.
+1. Start `projectCompiler.exe` and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well. 
 
 </details>
 
