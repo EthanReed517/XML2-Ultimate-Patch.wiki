@@ -1,4 +1,4 @@
-This page contains examples of different types of character operations for the X2UP. For details on how each operation works, see the page [Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters).
+This page contains examples of different types of character operations for the X2UP. For details on how each operation works, see the page [Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters). For explanation of which files should be in which folders, see the page [Folder Structures and File Layouts](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts).
 
 # Setting Up a New Character
 ## Cyclops (Example with Console Assets)
