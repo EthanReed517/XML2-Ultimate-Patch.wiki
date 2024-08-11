@@ -1,5 +1,7 @@
 # Playable Characters
-Character files can be found in the `1. Playable Characters` folder. Each character will have their own folder there, named after themselves. Usually, it's just their display name, unless there are multiple variants of the character (such as `Cable` for the main version of Cable, and `Cable - PSP` for the original PSP version of Cable). These folders are created using the built-in folder creation tool of `projectCompiler.exe`. This is what the structure should be within each character folder:
+Character files can be found in the `1. Playable Characters` folder. Each character will have their own folder there, named after themselves. Usually, it's just their display name, unless there are multiple variants of the character (such as `Cable` for the main version of Cable, and `Cable - PSP` for the original PSP version of Cable). These folders are created using the built-in folder creation tool of `projectCompiler.exe`. NPC-specific files will not be stored in the playable character folders, but files shared between the NPC and playable characters can be.
+
+This is what the structure should be within each character folder:
 
 <details>
 <summary>Expand to see summary</summary>
