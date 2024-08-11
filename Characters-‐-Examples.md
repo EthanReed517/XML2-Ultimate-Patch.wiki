@@ -209,7 +209,7 @@ This example will show how to work on a character from scratch after their folde
 <details>
 <summary>Expand to see steps</summary>
 
-Coming soon!
+Steps coming soon!
 
 </details>
 
@@ -299,7 +299,23 @@ This example will show how to modify a character that's already ready to release
 <details>
 <summary>Expand to see steps</summary>
 
-Coming soon!
+For this example, I'll show how to update the files if I changed Cyclops's power model, `models\powers\cyclops_pylon.igb`, to a custom version. Currently, I don't plan to actually do this, but this is just an example of how to do it.
+1. First, I replace the original files.
+   * The main custom version will be compatible with PC, PS2, and Xbox. I'll replace it in `1. Base Assets\models\powers`.
+   * The GameCube version will be unique, so I'll replace it in `2. Default Assets - GameCube\models\powers`.
+   * The PS2 version is no longer unique, so I'll remove it from `2. Default Assets - PS2\models\powers`.
+   * The PSP version will be unique, so I'll replace it in `2. Default Assets - PSP\models\powers`.
+2. The file is no longer unmodified on the PC version, so the `compileInfo.xml` file needs to be updated. Manually editing the file isn't a good idea, because it could mess up the formatting. Instead, I'll edit it using the functionality in `projectCompiler.exe`.
+   1. I'll launch `projectCompiler.exe` and navigate to the "Set up a compileInfo.xml file" option.
+   2. Cyclops is a playable character, so I'll pick the "Playable Character" option.
+   3. I'll navigate through and pick "Cyclops" from the list, since I'm updating him.
+   4. The next prompt will say that Cyclops already has a compileInfo.xml file set up and ask if I want to update it. I'll type Y for Yes, since I do. Then I'll dismiss the prompt to continue.
+   5. The program will display all of his existing settings, giving me the option to update them if I want to. Consoles, mods, basic information, skin information, loading screen information, and skin-specific file information are all fine, so I don't need to update them. I'll press N for no when it asks.
+   6. When the program gets to the unmodified file information, I'll type Y for Yes, because I want to update it.
+     * To update the information, I'll have to re-enter it. 
+     * `models\powers\cyclops_pylon.igb` is no longer unmodified, so the only file that I'll enter is `actors\01_cyclops.igb`. It's done the same way as it is when the file was originally set up.
+   7. I don't need to update the shared NPC info, so I'll press N for No.
+   8. After all the updates are complete, it will go back to the main menu. I can now exit the program, since the updates are done!
 
 </details>
 
