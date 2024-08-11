@@ -171,7 +171,7 @@ After a character's old format files have been reconfigured, the NPC versions of
 x
 
 # Updating Character Files
-x
+Updating character files refers specifically to sending the files out to their appropriate destinations.
 
 # Compiling Individual Characters
 X
