@@ -1,6 +1,7 @@
 # Playable Characters
-Character files can be found in the `1. Playable Characters` folder. Each character will have their own folder there, named after themselves. Usually, it's just their display name, unless there are multiple variants of the character (such as `Cable` for the main version of Cable, and `Cable - PSP` for the original PSP version of Cable). These folders are created using the built-in folder creation tool of `projectCompiler.exe`. NPC-specific files will not be stored in the playable character folders, but files shared between the NPC and playable characters can be.
+Character files can be found in the `1. Playable Characters` folder. Each character will have their own folder there, named after themselves. Usually, it's just their display name, unless there are multiple variants of the character (such as `Cable` for the main version of Cable, and `Cable - PSP` for the original PSP version of Cable). These folders are created using the built-in folder creation tool of `projectCompiler.exe`. 
 
+## Folder Structure
 This is what the structure should be within each character folder:
 
 <details>
@@ -85,5 +86,22 @@ This is what the structure should be within each character folder:
 * `(name)_(primary skin number).fb.xml`: The combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, skin swap (if applicable), entities file (if applicable), unique moveset (if applicable), power models (if applicable), and textures not in the permanent package (if applicable).
 * `(name)_(primary skin number)_nc.fb.xml`: The non-combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, unique moveset (if applicable), power models (if referenced in the herostat to be used in non-combat areas or the character select screen), and textures not in the permanent package (if applicable and used in effects referenced in the herostat)
 * `(name)_xml.fb.xml`: The _xml package for the character. This package will reference the talents file, entities (if applicable), and unique moveset (if applicable).
+
+</details>
+
+## Differences Between New and Old Folder Structure
+The folder structure has changed slightly between the current compiler and the older batch-based compiler. Here's what's different:
+
+<details>
+<summary>Expand to see differences</summary>
+
+* Instead of using `compile.bat`, `compile.ini`, `PCunmodified.cfg`, `specialCompile.bat`, `update.bat`, and `updateMaps.cfg`, all compiler information is in `compileInfo.xml`, which is a file set up by the new compiler. The old files will automatically be removed by the new compiler when updating files.
+* The `0. Simple Compilers` folder is no longer used, and neither are any of the files in this folder. These will automatically be removed by the new compiler when updating files.
+* The console package files are now in the main folder instead of the `1. Base Assets` folder. They are now `.fb.xml` files instead of `.fb.cfg` files, since the new compiler uses an integrated fb compiler rather from Raven-Formats than the old fbBuilder. These will automatically be moved and reconfigured by the new compiler when updating files.
+* The PC packages in `2. Default Assets - PC\packages\generated\characters` are now in `.xml` format instead of `.json` format. This is to make it easier to convert from the console's `.fb.xml` files. These will automatically be reconfigured by the new compiler.
+* Data entries for the playable character now use generic names: `herostat.txt`, `codex.json`, `dangerroom.json`, `items.json`, and `review_paths.json`, rather than names with the character's name. These will be automatically reconfigured by the new compiler.
+* Files for NPCs of playable characters are now stored in the NPC's folder rather than the playable characters folders.
+   * The npcstat entries and packages will automatically be reconfigured and moved by the new compiler.
+   * All other files must be moved manually.
 
 </details>
