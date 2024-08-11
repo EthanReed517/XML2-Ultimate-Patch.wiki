@@ -203,8 +203,8 @@ Once the files are all set up, they can be updated accordingly.
 </details>
 
 # Modifying a Character
-## Developing a character from scratch.
-This example will show how to work on a character from scratch after their folder has been set up, if they have no console assets available. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example.
+## Developing a new character.
+This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example.
 
 <details>
 <summary>Expand to see steps</summary>
