@@ -1,8 +1,8 @@
 This page contains examples of different types of character operations for the X2UP. For details on how each operation works, see the page [Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters). For explanation of which files should be in which folders, see the page [Folder Structures and File Layouts](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts).
 
 # Setting Up a New Character
-## Cyclops (Example with Console Assets)
-Cyclops already has a character set up for the X2UP, and all default characters have already been set up, but this example is going to use him to explain how a new character would be set up from console assets if that's ever needed.
+## Default Character
+This example will walk through how to set up a brand new folder for a playable character. All default characters have already been set up, so this example won't be needed for the X2UP, but I'm providing it just in case a character ever needs to be restarted. I'll use Cyclops to demonstrate how to do this.
 
 <details>
 <summary>Expand to see steps</summary>
@@ -95,8 +95,8 @@ Cyclops already has a character set up for the X2UP, and all default characters 
 
 </details>
 
-## Captain America (Example without Console Assets)
-Captain America has already been set up as a character in the X2UP, but this guide will use him as an example to show how to set up a brand new character with no existing console assets.
+## Custom Character
+This guide will show how to set up a new folder for a custom character. I'll use Daredevil for the example, since he hasn't been set up yet.
 
 <details>
 <summary>Expand to see steps</summary>
@@ -106,7 +106,7 @@ Coming soon!
 </details>
 
 # Converting a Character from the Old X2UP Compiler Format
-## Cyclops
+## Default Character
 Cyclops was previously set up in the X2UP when the old compiler format was used. These steps will show how to convert him to work in the new format.
 
 <details>
@@ -203,8 +203,8 @@ Once the files are all set up, they can be updated accordingly.
 </details>
 
 # Modifying a Character
-## Captain America (Developing from Scratch)
-This example will show how to work on a character from scratch after their folder has been set up, if they have no console assets available. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Captain America will be used for this example.
+## Developing a character from scratch.
+This example will show how to work on a character from scratch after their folder has been set up, if they have no console assets available. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example.
 
 <details>
 <summary>Expand to see steps</summary>
@@ -213,8 +213,8 @@ Coming soon!
 
 </details>
 
-## Cyclops (Reconfiguring Freshly Extracted Console Assets)
-This example will use the newly extracted Cyclops files from "Setting Up a New Character/Cyclops (Example with Console Assets)" to show how a newly extracted character could be modified to be release-ready for the X2UP.
+## Setting Up Freshly Extracted Console Assets
+This example will show how to reconfigure a default character after their folder has been set up and their assets have been extracted. All default characters have already been extracted and set up, so this example won't be needed for the X2UP. However, I'm providing this as an example just in case a character ever has to get restarted. I'll use the Cyclops files from "Setting Up a New Character/Default Character" to show this example.
 
 <details>
 <summary>Expand to see steps</summary>
@@ -229,7 +229,7 @@ After setting up a new character from console assets, there are several things t
 4. As an X2UP character, all of Cyclops's effect textures will be in the permanent package. `ripple.igb` is not in permanent, so I will move that there.
    * The PC and Xbox use the same version of effect textures, so those will be the `1. Base Assets` version. The GameCube, PS2, and PSP each will have their own unique versions in their respective `2. Default Assets` folders.
 5. Cyclops's power model, `models\powers\cyclops_pylon.igb`, is the same for the PC and Xbox, but unique for the other consoles. So I'll move this file from `2. Default Assets - PC` to `1. Base Assets`, and then delete it from `2. Default Assets - Xbox`. The file will stay as-is for the GameCube, PS2, and PSP. 
-6. The file distribution will now be as follows:
+6. The file distribution will now be as follows (refer to [Folder Structure and File Layout](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts) for more information):
    * `1. Base Assets`: animations, data files, PC/Xbox version of the power model.
      * Main skins, HUDs, 3D heads, icons, the CSP, comic cover, loading screens, and the visor boltons will be added here later.
    * `2. Default Assets - GameCube`: GameCube version of the power model.
@@ -241,7 +241,7 @@ After setting up a new character from console assets, there are several things t
      * PSP versions of the skins, HUDs, 3D heads, icons, the CSP, comic cover, loading screens, and the visor boltons will be added here.
    * `2. Default Assets - Xbox`: No files.
 
-After rearranging the files, the new X2UP files can be uploaded. For a new character, this would all happen gradually as the files are developed. Since Cyclops has these files available already, I'll upload them simultaneously.
+After rearranging the files, the new X2UP files can be uploaded. For a new character, this would all happen gradually as the files are developed. Since Cyclops has these files available already, I'll upload them simultaneously. Again, refer to [Folder Structure and File Layout](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts) for more information on which files go where.
 1. First, I'll add the new skins.
    * The skins that are compatible with the PC, PS2, and Xbox will go in `1. Base Assets\actors`.
    * The skins that are compatible with the GameCube will go in `2. Default Assets - GameCube\actors`.
@@ -293,7 +293,7 @@ Once the files are all set up, they can be updated accordingly.
 
 </details>
 
-## Cyclops (Modifying X2UP Files)
+## Modifying Files
 This example will show how to modify a character that's already ready to release but needs something changed. Cyclops's files will be used for an example.
 
 <details>
@@ -304,7 +304,6 @@ Coming soon!
 </details>
 
 # Compiling a Character for Individual Release
-## Captain America
 This example will show how an individual character can be compiled for release. Captain America will be used for this example.
 
 <details>
