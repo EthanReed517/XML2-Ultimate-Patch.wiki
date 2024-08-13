@@ -99,6 +99,7 @@ The folder structure has changed slightly between the current compiler and the o
 * The `0. Simple Compilers` folder is no longer used, and neither are any of the files in this folder. These will automatically be removed by the new compiler when updating files.
 * The console package files are now in the main folder instead of the `1. Base Assets` folder. They are now `.fb.xml` files instead of `.fb.cfg` files, since the new compiler uses an integrated fb compiler rather from Raven-Formats than the old fbBuilder. These will automatically be moved and reconfigured by the new compiler when updating files.
 * The PC packages in `2. Default Assets - PC\packages\generated\characters` are now in `.xml` format instead of `.json` format. This is to make it easier to convert from the console's `.fb.xml` files. These will automatically be reconfigured by the new compiler.
+* PSP-specific animations are no longer needed, as the PSP can use animations from the other consoles. Only one animation set is now needed.
 * Data entries for the playable character now use generic names: `herostat.txt`, `codex.json`, `dangerroom.json`, `items.json`, and `review_paths.json`, rather than names with the character's name. These will be automatically reconfigured by the new compiler.
 * Files for NPCs of playable characters are now stored in the NPC's folder rather than the playable characters folders.
    * The npcstat entries and packages will automatically be reconfigured and moved by the new compiler.
