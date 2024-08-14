@@ -15,7 +15,7 @@ This is what the structure should be within each character folder:
    * `3. No Cel Shade Assets`
      * `actors`: the no cel shade main skins for the PC, PS2, and Xbox. If applicable, no cel shade skin swaps for the PC and Xbox.
      * `models`: if applicable, any models without cel shading used by the character in their respective sub-folders. This should be the one compatible with the most consoles, usually either PC and Xbox (usually default models) or PC, PS2, and Xbox (usually custom models). If the model doesn't have a version with cel shading, the version without cel shading goes in the main `models` folder rather than here.
-   * `actors`: the animations for all 5 consoles, as well as the main skins for the PC, PS2, and Xbox. If applicable, skin swaps for the PC and Xbox.
+   * `actors`: the animations for all 5 consoles, as well as the main skins for the PC, PS2, and Xbox. Each character should have skins for all 9 slots, even if not all slots are used. Empty slots can be duplicates of the first skin. If applicable, skin swaps for the PC and Xbox.
    * `data`
      * `entities`: the character's entities file decompiled to JSON, with the file extension `.xmlb.json` (if applicable)
      * `fightstyles`: the character's unique moveset file decompiled to JSON, with the file extension `.xmlb.json` (if applicable)
@@ -24,7 +24,7 @@ This is what the structure should be within each character folder:
    * `effects`
      * `char`
        * (character's effects folder - should only be one): all effects used by the character decompiled to JSON, with the file extension `.xmlb.json`
-   * `hud`: the character's conversation portraits that are compatible with the PC, GameCube, PS2, and Xbox.
+   * `hud`: the character's conversation portraits that are compatible with the PC, GameCube, PS2, and Xbox. Each character should have portraits for all 9 skins, even if not all skin slots are used. Empty slots can be duplicates of the first portrait.
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the most consoles, usually either PC and Xbox (usually default models) or PC, PS2, and Xbox (usually custom models). If the model doesn't have a version with cel shading, the version without cel shading goes here.
    * `textures`: if the character is not in the X2UP and has an effect textures not found in the permanent package, they'll be placed here. This should be the version compatible with the PC and Xbox.
      * `comic`: if applicable, the character's comic cover that is compatible with PC and Xbox
@@ -32,7 +32,7 @@ This is what the structure should be within each character folder:
      * `ui`: the character's icons1 and icons2 files that are compatible with all consoles except for the PSP.
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the PC, PS2, and Xbox
+       * `characters`: the character's 3D heads that are compatible with the PC, PS2, and Xbox. Each character should have 3D heads for all 9 skins, even if not all skin slots are used. Empty slots can be duplicates of the first 3D head.
      * `models`
        * `characters`: the character's character select portrait that is compatible with the PC, GameCube, PS2, and Xbox.
 * `2. Default Assets - GameCube`
@@ -40,7 +40,7 @@ This is what the structure should be within each character folder:
    * `2. Bonus Features`: if applicable, bonus features that are compatible with the GameCube (refer to other assets in the `2. Default Assets - GameCube` folder to see what types could go here), each in their own sub-folder with a preview image and descriptive text file.
    * `2. Bonus Loading Screens`: if applicable, bonus loading screens that are compatible with the GameCube, each in their own sub-folder with a preview image and a descriptive text file.
    * `3. No Cel Shade Assets`
-     * `actors`: the no cel shade main skins for the GameCube. If applicable, no cel shade skin swaps for the GameCube.
+     * `actors`: the no cel shade main skins for the GameCube. Each character should have skins for all 9 slots, even if not all slots are used. Empty slots can be duplicates of the first skin. If applicable, no cel shade skin swaps for the GameCube.
      * `models`: if applicable, any models without cel shading used by the character in their respective sub-folders. This should be the one compatible with the GameCube. If the model doesn't have a version with cel shading, the version without cel shading should go in the main model folder rather than here.
    * `actors`: the main skins for the GameCube. If applicable, skin swaps for the GameCube.
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the GameCube. If the model doesn't have a version with cel shading, the version without cel shading goes here.
@@ -49,7 +49,7 @@ This is what the structure should be within each character folder:
      * `loading`: if applicable, the character's loading screens that are compatible with the GameCube
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the GameCube
+       * `characters`: the character's 3D heads that are compatible with the GameCube. Each character should have 3D heads for all 9 skins, even if not all skin slots are used. Empty slots can be duplicates of the first 3D head.
 * `2. Default Assets - PC`
    * `packages`
      * `generated`
@@ -70,7 +70,8 @@ This is what the structure should be within each character folder:
    * `2. Bonus Comic Covers`: if applicable, bonus comic covers that are compatible with the PSP, each in their own sub-folder with a preview image and a descriptive text file.
    * `2. Bonus Features`: if applicable, bonus features that are compatible with the PSP (refer to other assets in the `2. Default Assets - PSP` folder to see what types could go here), each in their own sub-folder with a preview image and descriptive text file.
    * `2. Bonus Loading Screens`: if applicable, bonus loading screens that are compatible with the PSP, each in their own sub-folder with a preview image and a descriptive text file.
-   * `actors`: the main skins for the PSP. If applicable, skin swaps for the PSP. PSP skins will not use cel shading.
+   * `actors`: the main skins for the PSP. Each character should have skins for all 9 slots, even if not all slots are used. Empty slots can be duplicates of the first skin. If applicable, skin swaps for the PSP. PSP skins will not use cel shading.
+   * `hud`: the character's conversation portraits that are compatible with the PSP. Each character should have portraits for all 9 skins, even if not all skin slots are used. Empty slots can be duplicates of the first portrait.
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the PSP. PSP models will not use cel shading.
    * `textures`: if the character is not in the X2UP and has an effect textures not found in the permanent package, they'll be placed here. This should be the version compatible with the PSP.
      * `comic`: if applicable, the character's comic cover that is compatible with PSP
@@ -78,7 +79,7 @@ This is what the structure should be within each character folder:
      * `ui`: the character's icons1 files that is compatible with the PSP.
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the PSP
+       * `characters`: the character's 3D heads that are compatible with the PSP. Each character should have 3D heads for all 9 skins, even if not all skin slots are used. Empty slots can be duplicates of the first 3D head.
      * `models`
        * `characters`: the character's character select portrait that is compatible with the PSP
 * `2. Default Assets - Xbox`: Generally, there are no files here for playable characters, as the Xbox files are all the same as the PC or common files, so they'll be found in `1. Base Assets`
