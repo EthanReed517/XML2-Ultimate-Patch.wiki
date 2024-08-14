@@ -229,16 +229,26 @@ Once the files are all set up, they can be updated accordingly.
 
 # Modifying a Character
 ## Developing a new character.
-This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example. 
+This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Captain America will be used for this example. He's already been developed, so this doesn't need to be done again, but this will just serve as an example for future characters.  
 
 <details>
 <summary>Expand to see steps</summary>
 
 1. The first thing that you can do when developing a new character is start adding files to them. This can be done in any order, and files can always be added and updated as development goes on. To be able to test a character in-game, you basically only need a skin and packages (I think).
-   * First, I can put the animation file in the `1. Base Assets\actors` folder.
-   * I can also put skins in the `1. Base Assets\actors` folder. For testing, only the skins that are in the herostat need to be in this folder. For release, there should be skins for all 9 slots that were picked earlier.
-     * If a character is only on the PC, then technically only the skins in the herostat need to exist. All 9 skins are needed if the character is going to be on consoles as well, to fill out the packages. If a character is on the PC and on consoles and has skin slots that aren't filled, then 9 skins can be added, and the list of unmodified PC files in the compileInfo file can be updated to exclude these skins.
-   * 
+   * Rather than going through the list of all files that Captain America uses and stating where they should go, I'll instead provide a link to the [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters), which has detailed information about which file types should go where.
+   * Some things to note:
+     * All data files should be decompiled to JSON. Anything in the `data` folder should have a `.engb.json` extension, and anything in the `effects` folder should have a `.xmlb.json` extension.
+     * PC packages do not need to be created manually; they will be automatically created from the console's `.fb.xml` files.
+2. If something changes in the `compileInfo.xml` file, it needs to be updated. Manually editing the file isn't a good idea, because it could mess up the formatting. Instead, it can be editing using the functionality in `projectCompiler.exe`.
+   1. Launch `projectCompiler.exe` and navigate to the "Set up a compileInfo.xml file" option.
+   2. This is for a playable character, so pick the "Playable Character" option.
+   3. Navigate through to pick the character, in this case Captain America.
+   4. The next prompt will say that the character already has a compileInfo.xml file set up and ask if I want to update it. Type Y for Yes. Then dismiss the prompt to continue.
+   5. The program will display all of his existing settings, giving the option to update them if needed. For anything that needs to be updated, press Y for Yes and then re-enter the information to be current. If it doesn't need to be updated, type N for No.
+   6. After all the updates are complete, it will go back to the main menu. You can now exit the program, since the updates are done!
+3. Once the files are all set up, they can be updated accordingly.
+   1. Start `projectCompiler.exe` and navigate to the "Update Files" menu option.
+   2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well.
 
 </details>
 
