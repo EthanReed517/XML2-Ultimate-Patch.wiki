@@ -229,7 +229,7 @@ Once the files are all set up, they can be updated accordingly.
 
 # Modifying a Character
 ## Developing a new character.
-This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Captain America will be used for this example. He's already been developed, so this doesn't need to be done again, but this will just serve as an example for future characters.  
+This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. I won't use a specific character for this example, because I would basically just be listing out a bunch of files and their destinations. Instead, I'll provide a more general overview of the process and which functions are used within it. If a more detailed tutorial is needed, I can build one out.
 
 <details>
 <summary>Expand to see steps</summary>
@@ -239,6 +239,7 @@ This example will show how to work on a custom character from scratch after thei
    * Some things to note:
      * All data files should be decompiled to JSON. Anything in the `data` folder should have a `.engb.json` extension, and anything in the `effects` folder should have a `.xmlb.json` extension.
      * PC packages do not need to be created manually; they will be automatically created from the console's `.fb.xml` files.
+     * If a character is on consoles, they should have files (skin, portrait, 3D head) for all 9 skins, regardless of how many are in the herostat. If the skin isn't in the herostat, then it can just be a duplicate of the primary skin. This is because the console packages must have files in them. The compiler will skip over these files for the PC release, so no extra files make it in.
 2. If something changes in the `compileInfo.xml` file, it needs to be updated. Manually editing the file isn't a good idea, because it could mess up the formatting. Instead, it can be editing using the functionality in `projectCompiler.exe`.
    1. Launch `projectCompiler.exe` and navigate to the "Set up a compileInfo.xml file" option.
    2. This is for a playable character, so pick the "Playable Character" option.
