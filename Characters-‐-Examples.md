@@ -96,42 +96,36 @@ This example will walk through how to set up a brand new folder for a playable c
 </details>
 
 ## Custom Character
-This guide will show how to set up a new folder for a custom character. I'll use Daredevil for the example, since he hasn't been set up yet.
+This guide will show how to set up a new folder for a custom character. I'll use Captain America for this example. He's already been set up, but he's a convenient example because I know which files he's going to use, so it will help me explain things more easily. Since he's already been set up, it's not necessary to set him up again, but this example will help show how custom characters do get set up.
 
 <details>
 <summary>Expand to see steps</summary>
 
-1. Daredevil has no XML2 assets, so there's no need to prep any assets before setting up his folder. You can immediately begin the folder setup process. 
+1. Captain America has no XML2 assets, so there's no need to prep any assets before setting up his folder. You can immediately begin the folder setup process. 
    1. Launch `projectCompiler.exe` and navigate to the "Set Up a New Asset Folder" option.
    2. Choose the "Playable Character" option.
-   3. After dismissing the prompt, the first option is to enter the name of the character folder. For that, I'll enter "Daredevil," since that's the best descriptive name for the character. 
-   4. The next question is which consoles the character is on. Daredevil is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on each to it, and then Enter after it's highlighted.
-   5. Next, it will ask about decompiling and copying the PC assets. Daredevil doesn't have default PC assets, so I'll type N for No.
-   6. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Daredevil just have a herostat to start, so I answer Y to that question only. If other files are ready at this point, or I knew I will be creating them now, then I would do so as well.
+   3. After dismissing the prompt, the first option is to enter the name of the character folder. For that, I'll enter "Captain America," since that's the best descriptive name for the character. 
+   4. The next question is which consoles the character is on. Captain America is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on PC to select it, and then Enter after it's highlighted.
+   5. Next, it will ask about decompiling and copying the PC assets. Captain America doesn't have default PC assets, so I'll type N for No.
+   6. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Captain America is just going to have a herostat and review_paths entry to start, so I answer Y to those questions only.
    7. The last message will state that the character doesn't have a `compileInfo.xml` file and that it will be created next. I press Enter to proceed.
 2. With the files uploaded, the compileInfo.xml file can now be set up.
-   1. The first question is which consoles the character is on. This question was already asked before, but it was easiest to ask it again to ensure that nothing was missed. Daredevil is only on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on each to it, and then Enter after it's highlighted.
-   2. Next, I'll be asked mod Daredevil is a part of. Daredevil will be in the MUE, which is a package mod. As such, I'll pick the option that says that he's in a package mod. When presented with the list, I'll navigate through it with the arrow keys and pick the MUE with the space bar, then press Enter to proceed. 
+   1. The first question is which consoles the character is on. This question was already asked before, but it was easiest to ask it again to ensure that nothing was missed. Captain America is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on PC to select it, and then Enter after it's highlighted.
+   2. Next, I'll be asked mod Captain America is a part of. He will be in the MUE, which is a package mod. As such, I'll pick the option that says that he's in a package mod. When presented with the list, I'll navigate through it with the arrow keys and pick the MUE with the space bar, then press Enter to proceed. 
    3. Next, I'll be asked about various basic information about Daredevil.
-     * Daredevil's internal name is "Daredevil."
-     * The name of Daredevil's herostat entry will be "Daredevil," since that's his character name and how the users will identify him.
-     * Daredevil's powerstyle file is called "ps_daredevil."
-     * Daredevil's talents entry is called "daredevil."
-     * Daredevil's effects folder is called "ddevil."
-     * Daredevil's sound file is called "ddevil."
-     * Daredevil does not have a comic cover currently, so I'll type N for No. This can be updated later if he gets a comic cover.
-   4. Next, I'll be asked about skins. Daredevil's skins are 18301, 18302, 18303, 18304, 18305, 18306, 18307, 18308, and 18309. I don't know which will be in the herostat currently without figuring out his skin list, but I can always update this later. For testing purposes, I can just say No to all right now.
-   5. Daredevil has 1 loading screen1: 18301.
-   6. I'll next be asked about skin-specific files.
-     * Daredevil has two skin-specific files: his animated batons. I type Y for Yes because he does. Technically, this could be skipped, since he's not on consoles and won't be able to have the benefit of skin-specific files, but I'll fill this out for the example. 
-     * I enter the full path to the first main skin-specific file, including folders and file extensions: `actors\18310.igb` (the original mod doesn't use this number, and the new one hasn't been decided, so this is just for the example). This is the file that will be used on the PC build for all skins.
-     * For each remaining skin, I just enter the file name, without folders or file extensions.
-     * Daredevil still has one more skin-specific file left, so I'll type Y for yes when asked if he has any more.
-     * Once again, I enter the full path to the first main skin-specific file, including folders and file extensions: `actors\18311.igb` (the original mod doesn't use this number, and the new one hasn't been decided, so this is just for the example). This is the file that will be used on the PC build for all skins.
-     * For each remaining skin, I just enter the file name, without folders or file extensions.
-     * Once information has been filled out for both skin-specific files, I'll press N for No when asked about any remaining ones.
-   7. I'll next be asked if Daredevil has any files that aren't modified and can be excluded from the PC build. He doesn't, because all his files will be new, so I'll type N for No.
-   8. I'll be asked if Daredevil shares any files with an NPC. He doesn't, so I'll type N for No.
+     * His internal name is "captainamerica."
+     * The name of his herostat entry will be "Captain America," since that's his character name and how the users will identify him.
+     * His powerstyle file is called "ps_captainamerica."
+     * His talents entry is called "captainamerica."
+     * His effects folder is called "captam."
+     * His sound file is called "captam."
+     * He does not have a comic cover currently, so I'll type N for No. This can be updated later if he gets a comic cover.
+   4. Next, I'll be asked about skins. His skins are 17601, 17602, 17603, 17604, 17605, 17606, 17607, 17608, and 17609. All 9 will be in the herostat, so I'll answer those questions accordingly.
+   5. He has 3 loading screens: 17601, 17602, and 17603.
+   6. I'll next be asked about skin-specific files. Since Captain America is on the PC only, he doesn't benefit from skin-specific files, so I'll type N for No here. If he was on consoles, he could have skin-specific shield models. If his release ever gets extended to the consoles, this information can be changed later.
+   7. I'll next be asked if he has any files that aren't modified and can be excluded from the PC build. He doesn't, because all his files will be new, so I'll type N for No. 
+     * If he was going to be on consoles in addition to PC, and he had any skins that were not in the herostat, then I could enter the skin, portrait, and 3D head file names for that skin so that they would be skipped from the PC release. Consoles need all 9 skins to have files, even if they're not in the herostat, in order to fill out the packages.
+   8. I'll be asked if he shares any files with an NPC. He doesn't, so I'll type N for No.
    9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. The process is now complete!
 
 </details>
@@ -235,12 +229,16 @@ Once the files are all set up, they can be updated accordingly.
 
 # Modifying a Character
 ## Developing a new character.
-This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example.
+This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. Daredevil will be used for this example. 
 
 <details>
 <summary>Expand to see steps</summary>
 
-Steps coming soon!
+1. The first thing that you can do when developing a new character is start adding files to them. This can be done in any order, and files can always be added and updated as development goes on. To be able to test a character in-game, you basically only need a skin and packages (I think).
+   * First, I can put the animation file in the `1. Base Assets\actors` folder.
+   * I can also put skins in the `1. Base Assets\actors` folder. For testing, only the skins that are in the herostat need to be in this folder. For release, there should be skins for all 9 slots that were picked earlier.
+     * If a character is only on the PC, then technically only the skins in the herostat need to exist. All 9 skins are needed if the character is going to be on consoles as well, to fill out the packages. If a character is on the PC and on consoles and has skin slots that aren't filled, then 9 skins can be added, and the list of unmodified PC files in the compileInfo file can be updated to exclude these skins.
+   * 
 
 </details>
 
