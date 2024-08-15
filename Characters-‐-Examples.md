@@ -235,7 +235,7 @@ This example will show how to work on a custom character from scratch after thei
 <summary>Expand to see steps</summary>
 
 1. The first thing that you can do when developing a new character is start adding files to them. This can be done in any order, and files can always be added and updated as development goes on. To be able to test a character in-game, you basically only need a skin and packages (I think).
-   * Rather than going through the list of all files that Captain America uses and stating where they should go, I'll instead provide a link to the [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters), which has detailed information about which file types should go where.
+   * Rather than going through the list of all files that a character uses and stating where they should go, I'll instead provide a link to the [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters), which has detailed information about which file types should go where.
    * Some things to note:
      * All data files should be decompiled to JSON. Anything in the `data` folder should have a `.engb.json` extension, and anything in the `effects` folder should have a `.xmlb.json` extension.
      * PC packages do not need to be created manually; they will be automatically created from the console's `.fb.xml` files.
