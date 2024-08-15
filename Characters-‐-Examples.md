@@ -360,11 +360,18 @@ For this example, I'll show how to update the files if I changed Cyclops's power
 </details>
 
 # Compiling a Character for Individual Release
-This example will show how an individual character can be compiled for release. Captain America will be used for this example.
+This example will show how an individual character can be compiled for release. Any character, regardless of which mod they're a part of (X2UP, package mods, or just an individual character) can be compiled for an individual release. Captain America will be used for this example.
 
 <details>
 <summary>Expand to see steps</summary>
 
-Coming soon!
+1. First, make sure that all files that you want for the character are present in their files and are set up the way you want them.
+2. Start `projectCompiler.exe`.
+3. Using the arrow keys, navigate to the menu option that says "Compile a Specific Character" and press Enter.
+4. Using the arrow keys, navigate through the list of characters to find the character that you want (Captain America in this case). Press Enter to pick him.
+5. Pick the console that you want to compile the character for. Captain America is only on the PC, so that's the only option. Press Enter here to proceed.
+6. If any errors are detected, the program will announce them. Otherwise, the program will say that the character was successfully compiled. You can press Enter to dismiss the message.
+7. Using the arrow keys, navigate to the "Exit" option of the main menu and press Enter to close the program.
+8. Captain America's compiled files will be in the `0. Ready Files` folder of the X2UP.
 
 </details>
