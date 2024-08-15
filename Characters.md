@@ -8,15 +8,18 @@ For examples on all of these operation types, see the page [Characters - Example
 * For explanation of which files should be in which folders, see the page [Folder Structures and File Layouts](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts).
 
 # Setting Up Character Folders
-The compiler has built-in functionality to set up a character folder for you. This is only needed when first setting up a new character. If a character already has a folder, this step can be skipped.
+The compiler has built-in functionality to set up a character folder for you. This is only needed when first setting up a new character. If a character already has a folder, this step can be skipped. Here's how to do it:
+
+<details>
+<summary>Expand to see steps</summary>
+
+First, a simple overview:
 1. To begin, double click on `projectCompiler.exe`.
 2. Using the arrow keys, navigate to the option that says "Set Up a New Asset Folder" and press Enter.
 3. Using the arrow keys, navigate to the option for "Playable Character" and press Enter.
 4. Press Enter to advance to the setup process.
 
 Each option will tell you what to enter, and it will also validate your answer to ensure that it's formatted correctly. Here's a more in-depth explanation for each question:
-<details>
-<summary>Expand to see explanations</summary>
 
 1. You'll be asked for the name of the character's folder. Type any name that makes sense for the character and then press Enter. Usually, this is the display name for the character, unless a specific descriptor is needed. The character's name will automatically be capitalized in title case.
 If a folder with this name already exists, you will be asked to pick a different name. This process is only needed for new characters, not existing characters, so don't continue if the character already has a folder. 
@@ -56,7 +59,12 @@ If a folder with this name already exists, you will be asked to pick a different
 </details>
 
 # Setting Up a `compileInfo.xml` File
-The `compileInfo.xml` file is an important file for the compiler process, as it tells the compiler lots of important information about the character. There are several ways to get to this process:
+The `compileInfo.xml` file is an important file for the compiler process, as it tells the compiler lots of important information about the character. Here's how to set one up (which includes creating a new one and updating an existing one:
+
+<details>
+<summary>Expand to see steps</summary>
+
+There are several ways to get to this process:
 * Setting up a new `compileInfo.xml` file:
    * Through menu options:
      1. To begin, double click on `projectCompiler.exe`.
@@ -75,8 +83,6 @@ The `compileInfo.xml` file is an important file for the compiler process, as it 
 When creating a new `compileInfo.xml` file, you'll be walked through all available settings. When updating an existing `compileInfo.xml` file, you'll be given the option to pick which settings you want to change only when choosing the option through the main menu. Both methods of updating a `compileInfo.xml` file will force you to re-enter settings that are incorrect.
 
 Each option will tell you what to enter, and it will also validate your answer to ensure that it's formatted correctly. Here's a more in-depth explanation for each question:
-<details>
-<summary>Expand to see explanations</summary>
 
 1. First, you'll be given the option to pick the consoles that the character uses. This list can be navigated with the arrow keys. Press the Space button to select an option, and then Enter after you've picked all the options that you want for the character.
 2. Next, you'll be asked which mod the character is a part of. Navigate with arrow keys and use Enter to select.
