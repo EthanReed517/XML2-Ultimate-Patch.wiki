@@ -174,10 +174,43 @@ After a character's old format files have been reconfigured, the NPC versions of
 </details>
 
 # Modifying Character Files
-x
+Modifying character files refers to adding, replacing, or removing a character's files. This is something that can be done at any point in the development process, from initial folder creation all the way up to release. 
+
+<details>
+<summary>Expand to see steps</summary>
+
+* When adding files, be sure to add them to the appropriate place per the [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters) page. 
+   * Be sure to keep in mind console-specific requirements. 
+* Data files should always stay decompiled rather than compiled. The [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters) page indicates which extension should be used.
+* If any information in the `compileInfo.xml` file changes (consoles, mods, basic info, skins, loading screens, skin-specific files, files that are unmodified on the PC, or shared NPC files), be sure to update the information in the file accordingly. See "Setting Up a `compileInfo.xml` File", above, for more information.
+* After making changes to files, it's a good idea to update the character's files. See "Updating Character Files," below, for more information.
+
+</details>
 
 # Updating Character Files
-Updating character files refers specifically to sending the files out to their appropriate destinations.
+Updating character files refers specifically to sending the files out to their appropriate destinations. Here's how to do it:
+
+<details>
+<summary>Expand to see steps</summary>
+
+1. Start projectCompiler.exe and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well.
+
+</details>
 
 # Compiling Individual Characters
-X
+Any character, regardless of which mod they're a part of (X2UP, package mods, or just an individual character) can be compiled for an individual release. Here's how to do it.
+
+<details>
+<summary>Expand to see steps</summary>
+
+1. First, make sure that all files that you want for the character are present in their files and are set up the way you want them.
+2. Start `projectCompiler.exe`.
+3. Using the arrow keys, navigate to the menu option that says "Compile a Specific Character" and press Enter.
+4. Using the arrow keys, navigate through the list of characters to find the character that you want. Press Enter to pick them.
+5. Pick the console that you want to compile the character for. Only the consoles that are in the character's compileInfo.xml file will be shown. Use the arrow keys to navigate through the options, and press Enter to proceed.
+6. If any errors are detected, the program will announce them. Otherwise, the program will say that the character was successfully compiled. You can press Enter to dismiss the message.
+7. Using the arrow keys, navigate to the "Exit" option of the main menu and press Enter to close the program.
+8. The compiled files will be in the `0. Ready Files` folder of the X2UP's main folder.
+
+</details>
