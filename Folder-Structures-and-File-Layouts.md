@@ -1,7 +1,7 @@
 # Packages
-The console packages are now compiled with the Raven-Formats FB tools instead of the NR FB tools (FBBuilder and FBExtractor). As such, the format is now a bit different to capture that information. Instead of cfg files, the packages are now xml files. The same information is in these files, it's just written a bit differently.
 
 ## Differences Between the `.fb.cfg` and `.fb.xml` File Structure
+The console packages are now compiled with the Raven-Formats FB tools instead of the NR FB tools (FBBuilder and FBExtractor). As such, the format is now a bit different to capture that information. Instead of cfg files, the packages are now xml files. The same information is in these files, it's just written a bit differently.
 
 <details>
 <summary>Expand to see summary</summary>
