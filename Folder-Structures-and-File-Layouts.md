@@ -14,7 +14,8 @@ The console packages are now compiled with the Raven-Formats FB tools instead of
      * An example is `actors/0101.igb actors/0101.igb actorskin`
    * In the `.xml` file, the lines are formatted `<(file type) filename="(file path)" />`
      * An example is `<actorskin filename="actors/0101.igb" />`
-   * In the `.xml` file, the file lines should have four spaces/an indent at the start of them for visual clarity.
+     * In the `.xml` file, the file lines should have four spaces/an indent at the start of them for visual clarity.
+
 To compare, here's `cyclops_0101_nc.fb.cfg`:
 ```
 actors/0101.igb actors/0101.igb actorskin
