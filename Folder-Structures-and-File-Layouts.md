@@ -40,6 +40,8 @@ And here's `cyclops_0101_nc.fb.xml`:
 </packagedef>
 ```
 
+All file names should include the full path, with folders and extensions, to allow for proper compilation on consoles.
+
 Some smaller added benefits of this change are the ability to use XML syntax highlighting, and also the fact that the file path only needs to be entered once instead of twice.
 
 </details>
@@ -130,9 +132,9 @@ This is what the structure should be within each character folder:
        * `characters`: the character's character select portrait that is compatible with the PSP
 * `2. Default Assets - Xbox`: Generally, there are no files here for playable characters, as the Xbox files are all the same as the PC or common files, so they'll be found in `1. Base Assets`
 * `compileInfo.xml`: the informational file for the compiler. This is created and updated using `projectCompiler.exe`.
-* `(name)_(primary skin number).fb.xml`: The combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, skin swap (if applicable), entities file (if applicable), unique moveset (if applicable), power models (if applicable), and textures not in the permanent package (if applicable).
-* `(name)_(primary skin number)_nc.fb.xml`: The non-combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, unique moveset (if applicable), power models (if referenced in the herostat to be used in non-combat areas or the character select screen), and textures not in the permanent package (if applicable and used in effects referenced in the herostat)
-* `(name)_xml.fb.xml`: The _xml package for the character. This package will reference the talents file, entities (if applicable), and unique moveset (if applicable).
+* `(name)_(primary skin number).fb.xml`: The combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, skin swap (if applicable), entities file (if applicable), unique moveset (if applicable), power models (if applicable), and textures not in the permanent package (if applicable). All files should be referenced by their full in-game file path.
+* `(name)_(primary skin number)_nc.fb.xml`: The non-combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, talents file, conversation portrait, both icon files, 3D head, unique moveset (if applicable), power models (if referenced in the herostat to be used in non-combat areas or the character select screen), and textures not in the permanent package (if applicable and used in effects referenced in the herostat). All files should be referenced by their full in-game file path.
+* `(name)_xml.fb.xml`: The _xml package for the character. This package will reference the talents file, entities (if applicable), and unique moveset (if applicable). All files should be referenced by their full in-game file path.
 
 </details>
 
