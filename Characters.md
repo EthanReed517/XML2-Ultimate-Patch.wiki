@@ -26,24 +26,22 @@ If a folder with this name already exists, you will be asked to pick a different
    * Magneto's could be "Magneto."
    * Beast, despite his internal name being "Beast_Hero," could have his folder simply called "Beast," because playable character folders are separate from NPC folders.
    * The PSP-exclusive version of Cable could be called "Cable (PSP)" to make him distinct from the main version of Cable that will ship with the base game.
-2. You'll be asked which consoles the character is on. This list can be navigated with the arrow keys. Press the Space button to select an option, and then Enter after you've picked all the options that you want for the character.
-3. For each console that you've picked, you'll be asked if you want to decompile assets for that console. 
+2. Next, you'll be walked through the process of setting up a `compileInfo.xml` file. Proceed below to learn how to do that, then return here. This is done first to establish what consoles the character is on to help set up the appropriate folders.
+3. For each console that the character is on, you'll be asked if you want to decompile assets for that console. 
    1. Type Y or Enter to do so, or N to skip this step. There currently isn't an option to do this later, so choose to do this step if the character has files available.
    2. If you choose to do this option, you'll next be given the option to enter a file path. You can copy a path from file explorer and paste it here with right click. The necessary path differs per console:
      * For the PC: 
        1. Enter a path to the PC game files, or a mod's extracted files. Press Enter after entering it.
        2. The program will confirm that a `packages\generated\characters` folder exists in this path. If not, you'll be asked to re-enter the file path.
-       3. You'll be asked to enter the character's internal name. Type it and press Enter. This will help locate their packages.
-       4. You'll be asked to enter the character's 2- or 3-digit character number. Type it and press Enter. This will help locate their packages.
-       5. The program will search for any packages using that internal name and number, as well as the `(internal name)_xml.pkgb` package.
-       6. Each package will be decompiled and searched through. The files in the package will be searched through and then copied to the character's folder in the X2UP.
-       7. All packages will also be copied to the character's folder in the X2UP.
+       3. The program will search for any packages using the character's internal name and number, as well as the `(internal name)_xml.pkgb` package.
+       4. Each package will be decompiled and searched through. The files in the package will be located and then copied to the character's folder in the X2UP.
+       5. All packages will also be copied to the character's folder in the X2UP.
      * For other consoles:
        1. Get all fb packages for the playable character from `packages\generated\characters` in `assetsfb.wad` and place them in a folder somewhere.
          * Pick only the playable character packages. This is any `(internal name)_(skin number).fb`, `(internal name)_(skin number)_nc.fb`, and `(internal name)_xml.fb` files. Do not pick any NPC or map packages.
        2. Enter the path to this folder in the program and then press Enter.
        3. The program will verify that there are `.fb` files in the entered folder. If not, you'll be asked to enter the path again.
-       4. Each package will be extracted. All files be copied to the character's folder in the X2UP, and so will the .xml files for the package.
+       4. Each package will be extracted. All files will be copied to the character's folder in the X2UP, and so will the .xml files for the package.
      * For PC and consoles, after all files have been copied, the data files will all be decompiled.
    3. After all files have been copied over and decompiled, the data files will be moved to the `1. Base Assets` folder.
      * If no console assets were decompiled, this step is skipped.
@@ -54,7 +52,6 @@ If a folder with this name already exists, you will be asked to pick a different
    4. Next, you'll be given the option to create empty data file entries for the character. Press Y or Enter to do so, or N to skip.
      * This is recommended, as it will give you the file with the correct name and format.
      * Only skip this step if the character will not have a data entry of that type.
-   5. Lastly, you'll be walked through the process of setting up a `compileInfo.xml` file. Proceed below to learn how to do that. 
 
 </details>
 
@@ -80,6 +77,7 @@ There are several ways to get to this process:
      3. Using the arrow keys, navigate to the option for "Playable Character" and press Enter.
      4. Using the arrow keys, navigate through the list of characters to one who already has a `compileInfo.xml` file yet and press Enter.
    * If errors are detected during validation. This is checked during the file update process, which is also called during the compilation process.
+
 When creating a new `compileInfo.xml` file, you'll be walked through all available settings. When updating an existing `compileInfo.xml` file, you'll be given the option to pick which settings you want to change only when choosing the option through the main menu. Both methods of updating a `compileInfo.xml` file will force you to re-enter settings that are incorrect.
 
 Each option will tell you what to enter, and it will also validate your answer to ensure that it's formatted correctly. Here's a more in-depth explanation for each question:
@@ -92,10 +90,10 @@ Each option will tell you what to enter, and it will also validate your answer t
      * A character can be part of multiple package mods, but if they're in the X2UP, the package mods don't need to be listed for them, because their files will be released with the X2UP.
    * If the character is being developed in the X2UP work space to take advantage of the tools and collaboration but isn't in the X2UP or any package mods, mark them as as an individual mod.
      * Individual mods can only be compiled by themselves and will not be compiled with the X2UP or a package mod.
-     * If a character is part of the X2UP or a package mod, they should not be marked as an individual mod, since they can't be part of the X2UP or package mod.
+     * If a character is part of the X2UP or a package mod, they should not be marked as an individual mod, since they can't be part of the X2UP or package mod. Any character can be compiled individually, even if they're not marked as an individual mod.
 3. You'll next be asked for some basic characteristics for the character.
    * The internal name is the character's name used within the game files. This is the value for `name = ` in the herostat, and is also the name used on their pacakges. Enter just the name with nothing else.
-   * The name for the character's herostat entry. This can be any name for the character that will be descriptive for their herostat entry when released alongside the relevant mod or to be added to OpenHeroSelect. Enter jsut the name with nothing else.
+   * The name for the character's herostat entry. This can be any name for the character that will be descriptive for their herostat entry when released alongside the relevant mod or to be added to OpenHeroSelect. Enter just the name with nothing else.
      * Magneto's value for this could be "Magneto."
      * Jean Grey's value for this could be "Jean Grey" despite her internal name being `phoenix`, because "Jean Grey" is the name she's associated with.
      * Beast's value for this could be "Beast" despite his internal name being `beast_hero`, because "Beast" is his character's name.
@@ -127,6 +125,7 @@ Each option will tell you what to enter, and it will also validate your answer t
    * This is used because all NPCs must now be stored separately from the playable characters, and this feature allows shared files to be copied to the NPCs.
    * For each shared NPC, you'll first be asked to enter the name of the NPC's folder. If there is already a folder set up for this NPC, enter that name. If the NPC doesn't have a folder yet, enter the name that the NPC's folder will have.
    * Next, you'll be asked about the path to the shared file. Enter the full relative file path for the file in the game, including the game's folders and file extensions.
+   * If the file is a skin, conversation portrait, or 3D head, you'll be asked if the number is different for the NPC. If this is the case, then the type Y for Yes, and then the updated name of the file without folders or extensions. If this is not the case, type N for No, and the file will use the same number for the NPC.
    * After each file, you'll be given the option to enter an additional file. Enter as many as needed.
    * After each NPC, you'll be given the option to enter additional NPCs. Enter as many as needed.
 9. If any files from the old compiler are detected, you'll be given the option to update them. See "Converting Old Style Characters," below, for more information on this.
@@ -194,7 +193,10 @@ Updating character files refers specifically to sending the files out to their a
 <summary>Expand to see steps</summary>
 
 1. Start projectCompiler.exe and navigate to the "Update Files" menu option.
-2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. 
+   * If any errors are detected, you'll be notified, and you'll have the ability to address them.
+   * This step will also check to ensure that all effect textures used in a character's effects are present in either the permanent package or in the character's personal packages. If there are any textures that aren't accounted for, you'll be notified of them. No action is needed at that point, but the effect textures should be added to the appropriate place before release.
+3. Once all updating is complete, you'll be notified as well.
 
 </details>
 
