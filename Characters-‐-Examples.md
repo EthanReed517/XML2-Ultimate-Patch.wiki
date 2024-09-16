@@ -69,14 +69,10 @@ This guide will show how to set up a new folder for a custom character. I'll use
    1. Launch `projectCompiler.exe` and navigate to the "Set Up a New Asset Folder" option.
    2. Choose the "Playable Character" option.
    3. After dismissing the prompt, the first option is to enter the name of the character folder. For that, I'll enter "Captain America," since that's the best descriptive name for the character. 
-   4. The next question is which consoles the character is on. Captain America is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on PC to select it, and then Enter after it's highlighted.
-   5. Next, it will ask about decompiling and copying the PC assets. Captain America doesn't have default PC assets, so I'll type N for No.
-   6. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Captain America is just going to have a herostat and review_paths entry to start, so I answer Y to those questions only.
-   7. The last message will state that the character doesn't have a `compileInfo.xml` file and that it will be created next. I press Enter to proceed.
-2. With the files uploaded, the compileInfo.xml file can now be set up.
-   1. The first question is which consoles the character is on. This question was already asked before, but it was easiest to ask it again to ensure that nothing was missed. Captain America is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on PC to select it, and then Enter after it's highlighted.
+2. Once the folder is created, I'll get the option to set up the `compileInfo.xml` file, which will help set up the files.
+   1. The first question is which consoles the character is on. Captain America is only going to be on the PC, so I'll pick just the PC by navigating with the arrow keys, pressing Space on PC to select it, and then Enter after it's highlighted.
    2. Next, I'll be asked mod Captain America is a part of. He will be in the MUE, which is a package mod. As such, I'll pick the option that says that he's in a package mod. When presented with the list, I'll navigate through it with the arrow keys and pick the MUE with the space bar, then press Enter to proceed. 
-   3. Next, I'll be asked about various basic information about Daredevil.
+   3. Next, I'll be asked about various basic information about Captain America.
      * His internal name is "captainamerica."
      * The name of his herostat entry will be "Captain America," since that's his character name and how the users will identify him.
      * His powerstyle file is called "ps_captainamerica."
@@ -88,9 +84,11 @@ This guide will show how to set up a new folder for a custom character. I'll use
    5. He has 3 loading screens: 17601, 17602, and 17603.
    6. I'll next be asked about skin-specific files. Since Captain America is on the PC only, he doesn't benefit from skin-specific files, so I'll type N for No here. If he was on consoles, he could have skin-specific shield models. If his release ever gets extended to the consoles, this information can be changed later.
    7. I'll next be asked if he has any files that aren't modified and can be excluded from the PC build. He doesn't, because all his files will be new, so I'll type N for No. 
-     * If he was going to be on consoles in addition to PC, and he had any skins that were not in the herostat, then I could enter the skin, portrait, and 3D head file names for that skin so that they would be skipped from the PC release. Consoles need all 9 skins to have files, even if they're not in the herostat, in order to fill out the packages.
    8. I'll be asked if he shares any files with an NPC. He doesn't, so I'll type N for No.
    9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. The process is now complete!
+3. After this, the setup process will continue.
+   1. Next, it will ask about decompiling and copying the PC assets. Captain America doesn't have default PC assets, so I'll type N for No.
+   2. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Captain America is just going to have a herostat and review_paths entry to start, so I answer Y to those questions only.
 
 </details>
 
@@ -105,9 +103,7 @@ Cyclops was previously set up in the X2UP when the old compiler format was used.
 2. Cyclops is a playable character, so pick the "Playable Character" option.
 3. Navigate though the list to Cyclops's name, and then pick him. The program will state that there isn't a compileInfo.xml file for Cyclops, and that you will be walked through the creation process.
    1. The first question is which consoles the character is on. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
-   ![](https://a.l3n.co/i/SecdPi.png)
    2. Next, I'll be asked mod Cyclops is a part of. Cyclops is in the X2UP and the AXE. However, these menu options are separate. This is because the X2UP is required for the AXE, and Cyclops's files will be in the X2UP already, so it's redundant to have him be in the AXE as well. His herostat can still be set up in the AXE when the herostat files are set up. As such, I'll pick the X2UP. 
-   ![](https://c.l3n.co/i/Secmd9.png)
    3. Next, I'll be asked about various basic information about Cyclops.
      * Cyclops's internal name is "cyclops."
      * The name of Cyclops's herostat entry will be "Cyclops," since that's his character name and how the users will identify him.
@@ -116,38 +112,26 @@ Cyclops was previously set up in the X2UP when the old compiler format was used.
      * Cyclops's effects folder is called "cyclop."
      * Cyclops's sound file is called "cyclop."
      * Cyclops does have a comic cover, and it's called "cyclops_cov"
-   ![](https://a.l3n.co/i/Sec3av.png)
    4. Next, I'll be asked about skins. Cyclops's skins are 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, and 0109. All 9 are in his herostat. 
-   ![](https://b.l3n.co/i/SecndF.png)
    5. Cyclops has 3 loading screens: 0101, 0102, and 0103.
-   ![](https://a.l3n.co/i/SecvM3.png)
    6. I'll next be asked about skin-specific files.
      * Cyclops has a skin-specific file: his visor bolton. I type Y for Yes because he does. 
-     ![](https://c.l3n.co/i/SecNtM.png)
      * I enter the full path to the main skin-specific file, including folders and file extensions: `models\bolton\cyclops_visor.igb`. This is the file that will be used on the PC build for all skins and for the main skin on consoles.
-     ![](https://b.l3n.co/i/SecfPa.png)
      * For each remaining skin, I just enter the file name, without folders or file extensions. 
-     ![](https://c.l3n.co/i/SecUje.png)
      * Cyclops has no other skin-specific files, so I type N for No when I'm asked if there are any others. 
-     ![](https://b.l3n.co/i/Seccqk.png)
    7. I'll next be asked if Cyclops has any files that aren't modified and can be excluded from the PC build. 
-     * Cyclops does, so I'll type Y for Yes. 
      ![](https://a.l3n.co/i/SeXKok.png)
      * I'll enter the full path to each file, including folders and extensions. Cyclops has two: his animations (`actors\01_cyclops.igb`) and his trap model (`models\powers\cyclops_pylon.igb`). Between the first and second file, I'll type Y for Yes to go to the second one.
-     ![](https://c.l3n.co/i/SeX72x.png)
      * After the last one, I'll type N for No, since he has no other unmodified files.
-     ![](https://a.l3n.co/i/SeXOJH.png)
    8. I'll be asked if Cyclops shares any files with an NPC.
-     * Cyclops does share files with one NPC: Simple Cyclops (cyclopssimple), his hub NPC variant. He does have two other NPC variants (Sinister Cyclops/sin_cyc and MoCap Cyclops/cyclops_mc), but they don't have any shared files with the playable version of Cyclops.
-     ![](https://a.l3n.co/i/Sebf9k.png)
-     * The NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
-     ![](https://b.l3n.co/i/SebUGH.png)
-     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file.
-     ![](https://c.l3n.co/i/SebwXK.png)
+     * Cyclops does share files with two NPCs: Simple Cyclops (cyclopssimple), his hub NPC variant, and Sinister Cyclops (sin_cyc), the version that you fight in the Infinite Factory. Sinister Cyclops has a different skin number than regular Cyclops, but the compiler supports this, so it's possible to set him up. Cyclops does have one other NPC variants (MoCap Cyclops/cyclops_mc), but he doesn't have any shared files with the playable version of Cyclops. I'll type Y for Yes at this question.
+     * The first NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Simple Cyclops uses a different number. He doesn't, so I'll type N for no.
      * After the last file, I'll type N for No, because there are no other files shared with this NPC.
-     ![](https://c.l3n.co/i/Sew29o.png)
+     * There is another NPC to add, so I'll type Y for Yes when asked if there are any more NPCs.
+     * Cyclops shares 3 files with this NPC: a skin (`actors\0104.igb`), a conversation portrait (`hud\hud_head_0104.igb`), and a 3D head (`ui\hud\characters\0104.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Sinister Cyclops uses a different number. He does, so I'll type Y for Yes. For the new name of the skin and 3D head, I'll type "0100", and for the conversation portrait, I'll type "hud_head_0100".
+     * After the last file, I'll type N for No, because there are no other files shared with this NPC.
      * Then, I'll type N for No again, because Cyclops doesn't share files with any other NPCs.
-     ![](https://a.l3n.co/i/SewAa2.png)
    9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. 
 4. However, Cyclops has some old format files from the old compiler. The program will automatically detect these and help you resolve them.
    1. First, I'll be asked about the old compiler files: `compile.bat`, `compile.ini`, `PCUnmodified.cfg`, `specialCompile.bat`, `update.bat`, `updateMaps.cfg`, and the `0. Simple Compilers` folder. For each, I'll be asked to confirm if they can be removed. None of them are needed anymore, so I'll type Y for Yes on all of them.
@@ -161,7 +145,6 @@ Cyclops was previously set up in the X2UP when the old compiler format was used.
      * For npcstat entries, I'll be given the option to pick an NPC folder to send the entry to after renaming it. I'll pick the relevant folders from before: "Simple Cyclops" for CyclopsSimple, "MoCap Cyclops" for Cyclops_MC, and "Sinister Cyclops" for Sin_Cyc.
 5. Once the compiler operations are done, I can close `projectCompiler.exe`.
 6. Next, I'll delete any animation files from `2. Default Assets - PSP\actors`, since we now know that the PSP can use the same animations as all other consoles.
-7. Additionally, I'll delete all packages from `2. Default Assets - PC\packages\generated\characters`, since they'll be remade automatically in the updated format when I run the updater. This will also clear out the NPC packages, which will be separately updated in their NPC folders. 
 7. Finally, all that's left is to move NPC files to their respective NPC folders. 
    * I moved the following files from `1. Playable Characters\Cyclops` to `2. NPCs\MoCap Cyclops`:
      * `1. Base Assets\actors\200_cyclops.igb`
@@ -225,7 +208,6 @@ This example will show how to reconfigure a default character after their folder
 
 After setting up a new character from console assets, there are several things that can be taken care of. Many files can be rearranged to omit duplicates, and some other files can be removed to make room for new custom assets.
 1. First, there will be files for all packages in all of the console mods. They should theoretically be all the same for each console, and only the ones for the first skin are needed. I'll copy `cyclops_0101.fb.xml`, `cyclops_0101_nc.fb.xml`, and `cyclops_xml.fb.xml` from the `2. Default Assets - GameCube` folder and move them out to the main `Cyclops` folder, and delete all the other `.fb.xml` files.
-![](https://c.l3n.co/i/Sn2anb.png)
 2. Next, the animations can be moved. One animation can be used for all 5 consoles, so only one set is needed. PSP animations won't be compatible with other consoles, but other console animations will be compatible with the PSP. The PC animations are the best choice, but the GameCube, PS2, or Xbox will work as well. Since Cyclops has PC animations, I'll take the animations (`01_cyclops.igb`) from `2. Default Assets - PC\actors` and move them to `1. Base Assets\actors`, and I'll delete all the others. 
 3. Cyclops is getting all new custom skins, HUDs, 3D heads, and icons, so I'll delete the old versions from all the `2. Default Assets` folders. I'll add the new files later. If I was keeping any of those files, I could rearrange them as needed.
    * The PC, PS2, and Xbox versions will use the same skins, HUDs, and 3D heads, so those skins will go in `1. Base Assets`. The GameCube and PSP will have unique versions of these assets, so their visuals will be in their respective `2. Default Assets` folders.
@@ -283,6 +265,7 @@ After rearranging the files, the new X2UP files can be uploaded. For a new chara
    * If the bonus content is compatible with multiple consoles, it can go in the `1. Base Assets` folder in a folder called `2. Bonus (bonus content type)`, depending on what the bonus content type is.
    * If the bonus content is compatible with only one console, it can go in that console's respective `2. Default Assets - (console)` folder, in a folder called `2. Bonus (bonus content type)`, depending on what the bonus content type is.
 12. Lastly, I'll reconfigure the packages to work with the new files.
+   * All files listed in the packages should list their full file path with the extension to avoid any issues with console compilation.
    * The main package, `cyclops_0101.fb.xml`, will contain the animation file, skin file, talents, entities, HUD, power models, both icon files, and the 3D head.
      * If Cyclops was a non-X2UP character, any effect textures that were not in the permanent package would be listed here. He doesn't, so there's nothing to add.
      * If Cyclops had a skin swap power, it would also be listed, but he doesn't, so there's nothing to add.
