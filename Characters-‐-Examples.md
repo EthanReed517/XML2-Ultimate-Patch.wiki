@@ -9,47 +9,14 @@ This example will walk through how to set up a brand new folder for a playable c
 
 1. First, prepare the files for upload.
    1. To begin, create a temporary folder where the console assets can be stored. I'll call it `Cyclops - Console Assets`, although the name doesn't really matter. Create a sub-folder for each console.
-   ![](https://c.l3n.co/i/SeFYo3.png)
-   2. For each console, take the character packages from `packages\generated\characters` in `assetsfb.wad` for that console and put them in the console-specific folder. Only put the playable character packages and no NPC packages. For Cyclops, I'll put every `cyclops_(skin number).fb` and `cyclops_(skin number)_nc.fb` package, as well as `cyclops_xml.fb`. The GameCube packages are shown, but I did this for all 4 consoles.
-   ![](https://a.l3n.co/i/SeFu80.png)
-2. Next, begin the setup and upload process. 
+   2. For each console, take the character packages from `packages\generated\characters` in `assetsfb.wad` for that console and put them in the console-specific folder. Only put the playable character packages and no NPC packages. For Cyclops, I'll put every `cyclops_(skin number).fb` and `cyclops_(skin number)_nc.fb` package, as well as `cyclops_xml.fb`. 
+2. Next, begin the setup process. 
    1. Launch `projectCompiler.exe` and navigate to the "Set Up a New Asset Folder" option.
-   ![](https://a.l3n.co/i/SeUtnC.png)
    2. Choose the "Playable Character" option.
-   ![](https://b.l3n.co/i/SeUTTz.png)
    3. After dismissing the prompt, the first option is to enter the name of the character folder. For that, I'll enter "Cyclops," since that's the best descriptive name for the character. 
-   ![](https://c.l3n.co/i/SeUJsr.png)
-   4. The next question is which consoles the character is on. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
-   ![](https://b.l3n.co/i/SeU9A3.png)
-   5. Next, it will ask about decompiling and copying the PC assets. Cyclops has default PC assets, so I'll type Y for Yes.
-   ![](https://c.l3n.co/i/SeU3OM.png)
-   6. The next option asks for the path to the PC files or a character mod. Cyclops is in the base PC game, so I'll enter the path to my PC game files. This can be done by typing, or by copying the path from file explorer and right clicking to paste.
-   ![](https://a.l3n.co/i/SeU4cQ.png)
-   7. Next, I'll be asked to enter Cyclops's internal name to find the packages. In this case, it's "cyclops."
-   ![](https://b.l3n.co/i/SeU7se.png)
-   8. I'll also be asked for his character number. In this case, it's "01."
-   ![](https://c.l3n.co/i/SeUODk.png)
-   9. All of Cyclops's assets from the packages will be copied from the game and put into the `2. Default Assets - PC` folder in Cyclops's character folder. All data files will be decompiled to `.json` except for packages, will will be decompiled to `.xml` (to match with the console package format).
-   ![](https://a.l3n.co/i/SeUlAx.png)
-   10. I'll next be asked about decompiling and copying the assets for each console. Cyclops has assets for each, so I'll type Y for Yes. The process is the same for each console, so I'll only show one. 
-   ![](https://b.l3n.co/i/SeUDDo.png)
-   11. For each console, I'll be asked for the path to the .fb packages. I'll enter the path to the folder that I set up earlier. 
-   ![](https://a.l3n.co/i/SeUPW9.png)
-   12. Each of the packages from that console will be decompiled. The files will be copied to the `2. Default Assets - (Console Name)` folder in Cyclops's character folder. All data files will be decompiled to `.json`. Package `.xml` files will be included as well. Language-specific data files will all be deleted automatically. 
-   ![](https://a.l3n.co/i/SeUFvv.png)
-   13. After repeating this process for the remaining consoles, I'll be asked which console I want to use as the source for the data files, if any. If I wanted, I could skip this step so that I could look at them myself. However, I'm sure that they're the same for all consoles, so I'll use the PC files as the source.
-   ![](https://a.l3n.co/i/SeUGNr.png)
-   14. The PC data files will be moved to the `1. Base Assets` folder (except for the packages, which are only used on the PC). The data files for all other consoles will be deleted.
-   ![](https://b.l3n.co/i/SeUhWF.png)
-   15. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Cyclops will have a codex, dangerroom, items, herostat, and review_paths file, so I answer Y to all of them. 
-   ![](https://a.l3n.co/i/SecZrQ.png)
-   16. The last message will state that the character doesn't have a `compileInfo.xml` file and that it will be created next. I press Enter to proceed.
-   ![](https://a.l3n.co/i/Sec1ik.png)
-3. With the files uploaded, the compileInfo.xml file can now be set up.
-   1. The first question is which consoles the character is on. This question was already asked before, but it was easiest to ask it again to ensure that nothing was missed. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
-   ![](https://a.l3n.co/i/SecdPi.png)
+3. Next, I'll set up the `compileInfo.xml` file for Cyclops. This will provide the compiler with his consoles and other information to help search for packages.
+   1. The first question is which consoles the character is on. Cyclops is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
    2. Next, I'll be asked mod Cyclops is a part of. Cyclops is in the X2UP and the AXE. However, these menu options are separate. This is because the X2UP is required for the AXE, and Cyclops's files will be in the X2UP already, so it's redundant to have him be in the AXE as well. His herostat can still be set up in the AXE when the herostat files are set up. As such, I'll pick the X2UP. 
-   ![](https://c.l3n.co/i/Secmd9.png)
    3. Next, I'll be asked about various basic information about Cyclops.
      * Cyclops's internal name is "cyclops."
      * The name of Cyclops's herostat entry will be "Cyclops," since that's his character name and how the users will identify him.
@@ -58,40 +25,37 @@ This example will walk through how to set up a brand new folder for a playable c
      * Cyclops's effects folder is called "cyclop."
      * Cyclops's sound file is called "cyclop."
      * Cyclops does have a comic cover, and it's called "cyclops_cov"
-   ![](https://a.l3n.co/i/Sec3av.png)
    4. Next, I'll be asked about skins. Cyclops's skins are 0101, 0102, 0103, 0104, 0105, 0106, 0107, 0108, and 0109. All 9 are in his herostat. 
-   ![](https://b.l3n.co/i/SecndF.png)
    5. Cyclops has 3 loading screens: 0101, 0102, and 0103.
-   ![](https://a.l3n.co/i/SecvM3.png)
    6. I'll next be asked about skin-specific files.
      * Cyclops has a skin-specific file: his visor bolton. I type Y for Yes because he does. 
-     ![](https://c.l3n.co/i/SecNtM.png)
      * I enter the full path to the main skin-specific file, including folders and file extensions: `models\bolton\cyclops_visor.igb`. This is the file that will be used on the PC build for all skins and for the main skin on consoles.
-     ![](https://b.l3n.co/i/SecfPa.png)
      * For each remaining skin, I just enter the file name, without folders or file extensions. 
-     ![](https://c.l3n.co/i/SecUje.png)
      * Cyclops has no other skin-specific files, so I type N for No when I'm asked if there are any others. 
-     ![](https://b.l3n.co/i/Seccqk.png)
    7. I'll next be asked if Cyclops has any files that aren't modified and can be excluded from the PC build. 
      * Cyclops does, so I'll type Y for Yes. 
-     ![](https://a.l3n.co/i/SeXKok.png)
      * I'll enter the full path to each file, including folders and extensions. Cyclops has two: his animations (`actors\01_cyclops.igb`) and his trap model (`models\powers\cyclops_pylon.igb`). Between the first and second file, I'll type Y for Yes to go to the second one.
-     ![](https://c.l3n.co/i/SeX72x.png)
      * After the last one, I'll type N for No, since he has no other unmodified files.
-     ![](https://a.l3n.co/i/SeXOJH.png)
    8. I'll be asked if Cyclops shares any files with an NPC.
-     * Cyclops does share files with one NPC: Simple Cyclops (cyclopssimple), his hub NPC variant. He does have two other NPC variants (Sinister Cyclops/sin_cyc and MoCap Cyclops/cyclops_mc), but they don't have any shared files with the playable version of Cyclops.
-     ![](https://a.l3n.co/i/Sebf9k.png)
-     * The NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
-     ![](https://b.l3n.co/i/SebUGH.png)
-     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file.
-     ![](https://c.l3n.co/i/SebwXK.png)
+     * Cyclops does share files with two NPCs: Simple Cyclops (cyclopssimple), his hub NPC variant, and Sinister Cyclops (sin_cyc), the version that you fight in the Infinite Factory. Sinister Cyclops has a different skin number than regular Cyclops, but the compiler supports this, so it's possible to set him up. Cyclops does have one other NPC variants (MoCap Cyclops/cyclops_mc), but he doesn't have any shared files with the playable version of Cyclops. I'll type Y for Yes at this question.
+     * The first NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Simple Cyclops uses a different number. He doesn't, so I'll type N for no.
      * After the last file, I'll type N for No, because there are no other files shared with this NPC.
-     ![](https://c.l3n.co/i/Sew29o.png)
+     * There is another NPC to add, so I'll type Y for Yes when asked if there are any more NPCs.
+     * Cyclops shares 3 files with this NPC: a skin (`actors\0104.igb`), a conversation portrait (`hud\hud_head_0104.igb`), and a 3D head (`ui\hud\characters\0104.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Sinister Cyclops uses a different number. He does, so I'll type Y for Yes. For the new name of the skin and 3D head, I'll type "0100", and for the conversation portrait, I'll type "hud_head_0100".
+     * After the last file, I'll type N for No, because there are no other files shared with this NPC.
      * Then, I'll type N for No again, because Cyclops doesn't share files with any other NPCs.
-     ![](https://a.l3n.co/i/SewAa2.png)
-   9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. The process is now complete!
-   ![](https://c.l3n.co/i/Sewcq7.png)
+   9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to proceed.
+4. After this, the file upload process will begin.
+   1. It will first ask about decompiling and copying the PC assets. Cyclops has default PC assets, so I'll type Y for Yes.
+   2. The next option asks for the path to the PC files or a character mod. Cyclops is in the base PC game, so I'll enter the path to my PC game files. This can be done by typing, or by copying the path from file explorer and right clicking to paste.
+   3. All of Cyclops's assets from the packages will be copied from the game and put into the `2. Default Assets - PC` folder in Cyclops's character folder. All data files will be decompiled to `.json` except for packages, will will be decompiled to `.xml` (to match with the console package format).
+   4. I'll next be asked about decompiling and copying the assets for each console. Cyclops has assets for each, so I'll type Y for Yes. The process is the same for each console, so I'll only show one. 
+   5. For each console, I'll be asked for the path to the .fb packages. I'll enter the path to the folder that I set up earlier for that specific console. 
+   6. Each of the packages from that console will be decompiled. The files will be copied to the `2. Default Assets - (Console Name)` folder in Cyclops's character folder. All data files will be decompiled to `.json`. Package `.xml` files will be included as well. Language-specific data files will all be deleted automatically. 
+   7. After repeating this process for the remaining consoles, I'll be asked which console I want to use as the source for the data files, if any. If I wanted, I could skip this step so that I could look at them myself. However, I'm sure that they're the same for all consoles, so I'll use the PC files as the source.
+   8. The PC data files will be moved to the `1. Base Assets` folder (except for the packages, which are only used on the PC). The data files for all other consoles will be deleted.
+   9. The next questions will ask about creating empty data entries. This is recommended for any data files that the character will be in, since it will create the file with the right name and extension. Cyclops will have a codex, dangerroom, items, herostat, and review_paths file, so I answer Y to all of them. 
 
 </details>
 
