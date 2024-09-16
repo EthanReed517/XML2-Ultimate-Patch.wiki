@@ -155,3 +155,9 @@ The folder structure has changed slightly between the current compiler and the o
    * All other files must be moved manually.
 
 </details>
+
+# NPCs
+Character files can be found in the `2. NPCs` folder. Each unique NPC has their own folder. [NPCs with variants](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Variant-Information) can be in a folder together. These folders are created using the built-in folder creation tool of `projectCompiler.exe`. 
+
+## Folder Structure
+This is what the structure should be within each character folder:
