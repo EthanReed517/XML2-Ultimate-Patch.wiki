@@ -1,3 +1,4 @@
+# Main Page
 [Main Page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki)
 
 # General Info
