@@ -180,12 +180,12 @@ This is what the structure should be within each character folder:
    * `effects`
      * `char`
        * (character's effects folder - should only be one): all effects used by the character decompiled to JSON, with the file extension `.xmlb.json`
-   * `hud`: the character's conversation portraits that are compatible with the PC, GameCube, PS2, and Xbox. There should be one conversation portrait for each skin. If unique portraits don't exist, they can be duplicates of the first one.
+   * `hud`: the character's conversation portraits that are compatible with the PC, GameCube, PS2, and Xbox. There should be one conversation portrait for each main skin. If unique portraits don't exist, they can be duplicates of the first one.
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the most consoles, usually either PC and Xbox (usually default models) or PC, PS2, and Xbox (usually custom models). If the model doesn't have a version with cel shading, the version without cel shading goes here.
    * `textures`: should be empty
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the PC, PS2, and Xbox. There should be one 3D head for each skin. If unique 3D heads don't exist, they can be duplicates of the first one.
+       * `characters`: the character's 3D heads that are compatible with the PC, PS2, and Xbox. There should be one 3D head for each main skin. If unique 3D heads don't exist, they can be duplicates of the first one.
 * `2. Default Assets - GameCube`
    * `2. Bonus Features`: if applicable, bonus features that are compatible with the GameCube (refer to other assets in the `2. Default Assets - GameCube` folder to see what types could go here), each in their own sub-folder with a preview image and descriptive text file.
    * `3. No Cel Shade Assets`
@@ -195,7 +195,7 @@ This is what the structure should be within each character folder:
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the GameCube. If the model doesn't have a version with cel shading, the version without cel shading goes here.
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the GameCube. There should be one 3D head for each skin. If unique 3D heads don't exist, they can be duplicates of the first one.
+       * `characters`: the character's 3D heads that are compatible with the GameCube. There should be one 3D head for each main skin. If unique 3D heads don't exist, they can be duplicates of the first one.
 * `2. Default Assets - PC`
    * `packages`
      * `generated`
@@ -208,7 +208,7 @@ This is what the structure should be within each character folder:
 * `2. Default Assets - PSP`
    * `2. Bonus Features`: if applicable, bonus features that are compatible with the PSP (refer to other assets in the `2. Default Assets - PSP` folder to see what types could go here), each in their own sub-folder with a preview image and descriptive text file.
    * `actors`: the main skins for the PSP. 
-   * `hud`: the character's conversation portraits that are compatible with the PSP. There should be one conversation portrait for each skin. If unique portraits don't exist, they can be duplicates of the first one.
+   * `hud`: the character's conversation portraits that are compatible with the PSP. There should be one conversation portrait for each main skin. If unique portraits don't exist, they can be duplicates of the first one.
    * `models`: if applicable, any models used by the character in their respective sub-folders. This should be the one compatible with the PSP. PSP models will not use cel shading.
    * `textures`: if the character is not in the X2UP and has an effect textures not found in the permanent package, they'll be placed here. This should be the version compatible with the PSP.
      * `comic`: if applicable, the character's comic cover that is compatible with PSP
@@ -216,11 +216,11 @@ This is what the structure should be within each character folder:
      * `ui`: the character's icons1 files that is compatible with the PSP.
    * `ui`
      * `hud`
-       * `characters`: the character's 3D heads that are compatible with the PSP. There should be one 3D head for each skin. If unique 3D heads don't exist, they can be duplicates of the first one.
+       * `characters`: the character's 3D heads that are compatible with the PSP. There should be one 3D head for each main skin. If unique 3D heads don't exist, they can be duplicates of the first one.
 * `2. Default Assets - Xbox`: Generally, there are no files here for NPCs, as the Xbox files are all the same as the PC or common files, so they'll be found in `1. Base Assets`
 * `compileInfo.xml`: the informational file for the compiler. This is created and updated using `projectCompiler.exe`.
-* `(name)_(primary skin number).fb.xml`: The combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, conversation portrait, 3D head, entities file (if applicable), unique moveset (if applicable), talents file (if applicable), and power models (if applicable). All files should be referenced by their full in-game file path. If a character has standard variants, there should be one of these for each variant.
-* `(name)_(primary skin number)_nc.fb.xml`: The non-combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, conversation portrait, 3D head, unique moveset (if applicable), and talents file (if applicable). All files should be referenced by their full in-game file path. If a character has standard variants, there should be one of these for each variant.
+* `(name)_(primary skin number).fb.xml`: The combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, conversation portrait, 3D head, mutant/leader skin (if applicable), entities file (if applicable), unique moveset (if applicable), talents file (if applicable), and power models (if applicable). All files should be referenced by their full in-game file path. If a character has standard variants, there should be one of these for each variant.
+* `(name)_(primary skin number)_nc.fb.xml`: The non-combat package for the character's primary skin for consoles in raven-formats XML package format. This package will reference the animation file, skin file, conversation portrait, 3D head, mutant/leader skin (if applicable), unique moveset (if applicable), and talents file (if applicable). All files should be referenced by their full in-game file path. If a character has standard variants, there should be one of these for each variant.
 * `(name)_xml.fb.xml`: The _xml package for the character. Only needed if the character reappears in multiple maps (reference default files to determine if this is necessary). This package will reference the talents file (if applicable), entities (if applicable), and unique moveset (if applicable). All files should be referenced by their full in-game file path. If a character has standard variants, there should be one of these for each variant.
 
 </details>
