@@ -11,4 +11,5 @@
 - [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Examples)
 
 ### NPCs
+- [Variant Information](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Variant-Information)
 - [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Folder-Structures)
