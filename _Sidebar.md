@@ -1,0 +1,13 @@
+[Main Page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki)
+
+# General Info
+- [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler)
+- [New Package Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/New-Package-Structure)
+
+# Playable Characters
+- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Character-Folder-Structures)
+- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters)
+- [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Examples)
+
+# NPCs
+- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Folder-Structures)
