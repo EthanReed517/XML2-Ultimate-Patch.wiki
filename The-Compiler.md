@@ -6,7 +6,8 @@ The compiler, projectCompiler.exe, is the main compiler program for this project
 * Update Files
    * This feature updates files to different destination sources:
      * Playable character files to the NPCs they share files with
-     * NPC files to maps that they use (pending release of this feature)
+     * NPC files to maps that they use
+     * NPC files to any [special variants](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Variant-Information) they use
      * Data entries to the data files
    * This feature also validates the compileInfo.xml file and other files for that asset.
    * This feature is also automatically run before compiling.
