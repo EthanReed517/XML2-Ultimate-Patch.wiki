@@ -6,8 +6,8 @@
 - [New Package Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/New-Package-Structure)
 
 ### Playable Characters
-- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Character-Folder-Structures)
-- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters)
+- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Folder-Structure)
+- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Operations)
 - [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Examples)
 
 ### NPCs
