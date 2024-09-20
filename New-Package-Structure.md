@@ -1,9 +1,6 @@
 ## Differences Between the `.fb.cfg` and `.fb.xml` File Structure
 The console packages are now compiled with the Raven-Formats FB tools instead of the NR FB tools (FBBuilder and FBExtractor). As such, the format is now a bit different to capture that information. Instead of cfg files, the packages are now xml files. The same information is in these files, it's just written a bit differently.
 
-<details>
-<summary>Expand to see summary</summary>
-
 * Since the new files are `.xml` files, they are in XML format. That means that everything is now contained within an XML root, so there needs to be a line at the beginning and end for this root.
    * The first line is always `<packagedef>`
    * The last line is always `</packagedef>`
@@ -41,5 +38,3 @@ And here's `cyclops_0101_nc.fb.xml`:
 All file names should include the full path, with folders and extensions, to allow for proper compilation on consoles.
 
 Some smaller added benefits of this change are the ability to use XML syntax highlighting, and also the fact that the file path only needs to be entered once instead of twice.
-
-</details>
