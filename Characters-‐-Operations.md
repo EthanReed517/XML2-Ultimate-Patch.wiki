@@ -179,16 +179,16 @@ Modifying character files refers to adding, replacing, or removing a character's
 <details>
 <summary>Expand to see steps</summary>
 
-* When adding files, be sure to add them to the appropriate place per the [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters) page. 
+* When adding files, be sure to add them to the appropriate place per the [Characters - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Folder-Structure) page. 
    * Be sure to keep in mind console-specific requirements. 
-* Data files should always stay decompiled rather than compiled. The [Folder Structure and File Layout for Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts#playable-characters) page indicates which extension should be used.
+* Data files should always stay decompiled rather than compiled. The [Characters - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Folder-Structure) page indicates which extension should be used.
 * If any information in the `compileInfo.xml` file changes (consoles, mods, basic info, skins, loading screens, skin-specific files, files that are unmodified on the PC, or shared NPC files), be sure to update the information in the file accordingly. See "Setting Up a `compileInfo.xml` File", above, for more information.
 * After making changes to files, it's a good idea to update the character's files. See "Updating Character Files," below, for more information.
 
 </details>
 
 # Updating Character Files
-Updating character files refers specifically to sending the files out to their appropriate destinations. Here's how to do it:
+Updating character files refers specifically to sending the files out to their appropriate destinations. It's also used to check the validity of the character files. Here's how to do it:
 
 <details>
 <summary>Expand to see steps</summary>
