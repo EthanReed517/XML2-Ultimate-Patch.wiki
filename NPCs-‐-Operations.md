@@ -109,3 +109,44 @@ Each option will tell you what to enter, and it will also validate your answer t
 9. If any files from the old compiler are detected, you'll be given the option to update them. See "Converting Old Style NPCs," below, for more information on this.
 
 </details>
+
+# Converting Old Style Characters
+If a character was set up with the old style compiler that used a series of batch files, their files can be updated to the new style. There are 4 parts to this:
+1. Setting up a new NPC folder for any special variants. See "Setting Up NPC Folders", above, for more information. 
+2. Setting up the `compileInfo.xml` file.
+   * This is covered above, in "Setting Up a `compileInfo.xml` File."
+3. Removing old compiler files.
+   * This is mentioned at the end of "Setting Up a `compileInfo.xml` File" and will occur at the end of the process to set up a `compileInfo.xml` file. The steps will be explained below.
+4. Moving NPC files.
+   * This will also be covered below.
+
+<details>
+<summary>Expand to see steps for removing old compiler files</summary>
+
+This process begins after the creation of the `compileInfo.xml` file, after the message that says "compileInfo.xml file created." Each step only occurs if the relevant file is detected. If the file doesn't exist, the file will be skipped.
+1. You'll first be asked about old compiler files: `compile.bat`, `compile.ini`, `PCUnmodified.cfg`, `specialCompile.bat`, `update.bat`, `updateMaps.cfg`, and the `0. Simple Compilers` folder.
+   * For each, you'll be asked if the file should be removed. Type Y or Enter for yes, or N for no. These files are no longer used, and all information from them should now be contained in the `compileInfo.xml` file, so there's no need to keep them around.
+2. You'll then be asked about the `.fb.cfg` files.
+   * If the NPC's internal name is detected in the `.fb.cfg` file's name, then it will be assumed to be a package for that NPC. You'll have the option to transcribe it to the new format, or to skip it. 
+     * Press Y or Enter to transcribe, or N to skip.
+     * There's not much reason to skip, as the file isn't useful in the old format.
+   * If the character's internal name is _not_ detected in the `.fb.cfg` file's name, then it will be assumed to be a package for a special variant. You'll have 3 options:
+     * It is an NPC package. It will be reconfigured and sent to an NPC folder.
+       * This option should be picked almost every time, as these files are generally needed, but need to be in the correct format and folder to be useful. 
+       * If you pick this option, you'll be asked about the NPC's folder name. Be sure to pick the correct name, as the folder will be created if it doesn't exist.
+     * It's an unneeded package. It will be deleted.
+       * It's rare that this option will be needed, as most `.fb.cfg` files are needed.
+     * Skip the package.
+       * It's also rare that this option should be used, as the old format is no longer used.
+3. You'll then be asked about the data files.
+   * For the codex and review_paths entries, you'll be asked if you want to update the name to the new format. There's no reason to say No, as the old naming convention won't work anymore.
+   * For the npcstat entries, it will check if the NPC's internal name is in the npcstat entry. 
+     * If the NPC's internal name is found in the npcstat entry, you'll be asked about updating the name to the new format. There's no reason to say No, as the old naming convention won't work anymore. 
+     * If the NPC's internal name is _not_ found in the npcstat entry, you'll be asked if you want to send the entry to another NPC's folder. Once again, there's no reason to say No, as the file is useless to the main NPC. After pressing Y, you can enter the name of an NPC folder to send the file to.
+
+</details><details>
+<summary>Expand to see steps for moving NPC files</summary>
+
+After an NPC's old format files have been reconfigured, the special variants of the NPC will now have separate folders. As such, the special variants's files no longer need to be in the same folder as the main NPC. As such, each file should be moved to the special variants's folder using the same folder structure. See [NPCs - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) for more information.
+
+</details>
