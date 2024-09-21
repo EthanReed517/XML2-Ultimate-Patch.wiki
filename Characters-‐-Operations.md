@@ -133,12 +133,13 @@ Each option will tell you what to enter, and it will also validate your answer t
 </details>
 
 # Converting Old Style Characters
-If a character was set up with the old style compiler that used a series of batch files, their files can be updated to the new style. There are 3 parts to this:
-1. Setting up the `compileInfo.xml` file.
+If a character was set up with the old style compiler that used a series of batch files, their files can be updated to the new style. There are 4 parts to this:
+1. If a character has NPC files in their folder, you can set up a folder for their NPC where the files will go. See [NPCs - Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Operations) for more information. 
+2. Setting up the `compileInfo.xml` file.
    * This is covered above, in "Setting Up a `compileInfo.xml` File."
-2. Removing old compiler files.
+3. Removing old compiler files.
    * This is mentioned at the end of "Setting Up a `compileInfo.xml` File" and will occur at the end of the process to set up a `compileInfo.xml` file. The steps will be explained below.
-3. Moving NPC files.
+4. Moving NPC files.
    * This will also be covered below.
 
 <details>
@@ -168,7 +169,7 @@ This process begins after the creation of the `compileInfo.xml` file, after the 
 <details>
 <summary>Expand to see steps for moving NPC files</summary>
 
-After a character's old format files have been reconfigured, the NPC versions of the character will now have separate folders. As such, the NPC's files no longer need to be in the same folder as the playable character. As such, each file should be moved to the NPC's folder using the same folder structure.
+After a character's old format files have been reconfigured, the NPC versions of the character will now have separate folders. As such, the NPC's files no longer need to be in the same folder as the playable character. As such, each file should be moved to the NPC's folder using the same folder structure. See [NPCs - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) for more information.
 
 </details>
 
