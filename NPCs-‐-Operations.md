@@ -110,7 +110,7 @@ Each option will tell you what to enter, and it will also validate your answer t
 
 </details>
 
-# Converting Old Style Characters
+# Converting Old Style NPCs
 If a character was set up with the old style compiler that used a series of batch files, their files can be updated to the new style. There are 4 parts to this:
 1. Setting up a new NPC folder for any special variants. See "Setting Up NPC Folders", above, for more information. 
 2. Setting up the `compileInfo.xml` file.
@@ -147,6 +147,34 @@ This process begins after the creation of the `compileInfo.xml` file, after the 
 </details><details>
 <summary>Expand to see steps for moving NPC files</summary>
 
-After an NPC's old format files have been reconfigured, the special variants of the NPC will now have separate folders. As such, the special variants's files no longer need to be in the same folder as the main NPC. As such, each file should be moved to the special variants's folder using the same folder structure. See [NPCs - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) for more information.
+After an NPC's old format files have been reconfigured, the special variants of the NPC will now have separate folders. As such, the special variant's files no longer need to be in the same folder as the main NPC. As such, each file should be moved to the special variant's folder using the same folder structure. See [NPCs - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) for more information.
+
+</details>
+
+# Modifying NPC Files
+Modifying NPC files refers to adding, replacing, or removing a character's files. This is something that can be done at any point in the development process, from initial folder creation all the way up to release. 
+
+<details>
+<summary>Expand to see steps</summary>
+
+* When adding files, be sure to add them to the appropriate place per the [NPCs - Folder Structuer](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) page. 
+   * Be sure to keep in mind console-specific requirements. 
+* Data files should always stay decompiled rather than compiled. The [NPCs - Folder Structuer](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure) page indicates which extension should be used.
+* If any information in the `compileInfo.xml` file changes (consoles, mods, basic info, variants, maps, files that are unmodified on the PC, or shared NPC files), be sure to update the information in the file accordingly. See "Setting Up a `compileInfo.xml` File", above, for more information.
+* After making changes to files, it's a good idea to update the NPC's files. See "Updating NPC Files," below, for more information.
+
+</details>
+
+# Updating NPC Files
+Updating NPC files refers specifically to sending the files out to their appropriate destinations. It's also used to check the validity of the NPC files. Here's how to do it:
+
+<details>
+<summary>Expand to see steps</summary>
+
+1. Start projectCompiler.exe and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. 
+   * If any errors are detected, you'll be notified, and you'll have the ability to address them.
+   * This step will also check to ensure that all effect textures used in an NPC's effects are present in either the permanent package or in the character's personal packages. If there are any textures that aren't accounted for, you'll be notified of them. No action is needed at that point, but the effect textures should be added to the appropriate place before release.
+3. Once all updating is complete, you'll be notified as well.
 
 </details>
