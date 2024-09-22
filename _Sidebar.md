@@ -2,6 +2,7 @@
 [Main Page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki)
 
 ### General Info
+- [Main Folder Overview](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Main-Folder-Overview)
 - [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler)
 - [New Package Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/New-Package-Structure)
 
