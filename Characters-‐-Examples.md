@@ -1,4 +1,4 @@
-This page contains examples of different types of character operations for the X2UP. For details on how each operation works, see the page [Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters). For explanation of which files should be in which folders, see the page [Folder Structures and File Layouts](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Folder-Structures-and-File-Layouts).
+This page contains examples of different types of character operations for the X2UP. For details on how each operation works, see the page [Characters - Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Operations). For explanation of which files should be in which folders, see the page [Characters - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Folder-Structure).
 
 # Setting Up a New Character
 ## Default Character
