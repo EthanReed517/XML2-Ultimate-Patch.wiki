@@ -59,7 +59,7 @@ The Anubite Greater is an NPC that has only standard variants (AnubiteGreater_a,
 3. Navigate though the list to Anubite Greater's name, and then pick him. The program will state that there isn't a compileInfo.xml file for Anubite Greater, and that you will be walked through the creation process.
    1. The first question is which consoles the character is on. Anubite Greater is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
    2. Next, I'll be asked if Anubite Greater has any standard variants. He does, so I'll type Y for Yes.
-   3. Next, I'll be asked about various basic information about Banshee.
+   3. Next, I'll be asked about various basic information about Anubite Greater.
      * Since there are standard variants, the internal name is the same for all of them except for the suffix. The shared portion of the internal name is "anubitegreater", so I'll enter "anubitegreater" for the internal name. 
      * The skin number of the first variant (anubitegreater_a) is 5201.
      * Anubite Greater does have a powerstyle, so I'll type Y for Yes, and then enter its name (ps_anubite_greater)
@@ -107,7 +107,76 @@ Mister Sinister is an NPC that has only special variants (MrSinister and MrSinis
 <details>
 <summary>Expand to see steps</summary>
 
-Info coming soon!
+1. Because there are two special variants of Mister Sinister, I need to create a new folder for one of them. Since the folder is named "MrSinister", I'll leave MrSinister there, and then I'll create a new folder for MrSinisterFinal:
+   1. Start `projectCompiler.exe` and go to "Set up a New Asset Folder."
+   2. Mister Sinister is an NPC, so pick the "NPC" option. 
+   3. The program will state that you'll be walked through the folder setup process. Press Enter to continue.
+   4. You'll be asked about the name of the folder. I'll call it "MrSinisterFinal."
+   5. The program will announce that you'll now be walked through the compileInfo.xml creation process. Press Enter to acknowledge and continue.
+     1. The first question is which consoles the character is on. Mister Sinister Final is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+     2. Next, I'll be asked if MrSinisterFinal has any standard variants. He doesn't, so I'll type N for No.
+     3. Next, I'll be asked about various basic information about MrSinisterFinal.
+       * His internal name is "MrSinisterFinal."
+       * His skin number is 4801.
+       * He does have a powerstyle, so I'll type Y for Yes, and then enter its name (ps_sinfinal)
+       * He does not have a talents file, so I'll type N for No. 
+       * He does have an effects folder, so I'll type Y for Yes, and then enter its name (mrsin)
+       * He does have a sound file, so I'll type Y for Yes, and then enter its name (mrsin)
+     4. I'll next be asked if MrSinisterFinal has any files that aren't modified and can be excluded from the PC build. 
+       * I'll enter the full path to each file, including folders and extensions. Mister Sinister has several: his animation file (`actors\48_mr_sinister.igb`), his powerstyle (`data\powerstyles\ps_sinfinal.xmlb`), and 5 effects files: `effects\char\mrsin\attack.xmlb`, `effects\char\mrsin\p1_charge.xmlb`, `effects\char\mrsin\p1_impact.xmlb`, `effects\char\mrsin\p1_power.xmlb`, and `effects\char\mrsin\p2_charge.xmlb`.
+         * In the old compiler, it was possible to exclude an entire folder from the PC build. This is no longer possible because of how Python handles folders vs files, but luckily NPCs rarely have very many files. 
+       * In between each file, I'll type Y for Yes to add the next one.
+       * After entering the last file, I'll type N for No, since he has no other unmodified files.
+     5. Next, I'll be asked if MrSinisterFinal shares any files with a special NPC variant. He does, but MrSinister comes alphabetically before MrSinisterFinal. The compiler will run through the folders in alphabetical order, so it's better to have MrSinister send files to MrSinisterFinal rather than the other way around. As such, I'll type N for No.
+     6. Next, I'll be asked if MrSinisterFinal is in any maps.
+       * He is in one map (egypt1), so I'll type Y for Yes.
+       * For the map, I'll type just the map's name, and not any of the folders it's in. For instance, for egypt1, I'll just type "egypt1" and not "act5\egypt\egypt1". 
+       * Since he's not in any other maps, I'll type N for No.
+   6. After creating the compileInfo file, it will ask if I want to decompile the assets for the consoles. The assets already exists and are decompiled, so I'll type N for No for each. 
+   7. I'll also type N for No when asked about creating blank data entries, since he already has these.
+2. Next, I'll reconfigure the existing folder of MrSinister to the new format.
+   1. Start `projectCompiler.exe` and go to "Set up a compileInfo.xml file."
+   2. MrSinister is an NPC, so pick the "NPC" option.
+   3. Navigate though the list to MrSinister 's name, and then pick him. The program will state that there isn't a compileInfo.xml file for MrSinister, and that you will be walked through the creation process.
+     1. The first question is which consoles the character is on. MrSinister is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+     2. Next, I'll be asked if MrSinister has any standard variants. He doesn't, so I'll type N for No.
+     3. Next, I'll be asked about various basic information about MrSinister.
+       * His internal name is "MrSinister."
+       * His skin number is 4801.
+       * He doesn't have a powerstyle, talents, effects folder, or sounds, so I'll type N for No for all of those options.
+     4. I'll next be asked if MrSinister has any files that aren't modified and can be excluded from the PC build. 
+       * I'll enter the full path to each file, including folders and extensions. MrSinister has one: his animation file (`actors\48_mr_sinister.igb`).
+       * In between each file, I'll type Y for Yes to add the next one.
+       * After entering the last file, I'll type N for No, since he has no other unmodified files.
+     5. I'll be asked if MrSinister shares any files with a special variant. As mentioned earlier, of the two special variants, MrSinister comes alphabetically before MrSinisterFinal, so the shared files should come from him.
+       * He shares 4 files with "MrSinisterFinal": `actors\48_mr_sinister.igb`, `actors\4801.igb`, `hud\hud_head_4801.igb`, and `ui\hud\characters\4801.igb`. 
+       * I'll type Y for yes, and then enter "MrSinisterFinal" as the folder name. 
+       * For each file, I'll enter the full in-game file path with the extension. For the skin, portrait, and 3D head, I'll be asked if the number is different. I'll type N for No. Between each file, I'll type Y for Yes to add another. 
+       * After the last file, I'll type N for No, since there are no more files to add.
+       * After that, I'll type N for No, since he doesn't share files with any other special variants. 
+     6. Next, I'll be asked if MrSinister is in any maps.
+       * He is in two maps (genosha2 and infinite6), so I'll type Y for Yes.
+       * For each map, I'll type just the map's name, and not any of the folders it's in. For instance, for genosha2, I'll just type "genosha2" and not "act1\genosha\genosha2". Between each map, I'll type Y for Yes to add the next one.
+       * After the last map, I'll type N for No, since he's not in any other maps.
+     8. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. 
+  4. MrSinister has some old format files from the old compiler. The program will automatically detect these and help you resolve them.
+   1. First, I'll be asked about the old compiler files: `compile.bat`, `compile.ini`, `PCUnmodified.cfg`, `specialCompile.bat`, `update.bat`, `updateMaps.cfg`, and the `0. Simple Compilers` folder. For each, I'll be asked to confirm if they can be removed. None of them are needed anymore, so I'll type Y for Yes on all of them.
+   2. Next, I'll be asked about the old .fb.cfg files. 
+     * The program now uses the Raven-Formats FB tools, which use .xml files to define the packages. The program will help you reconfigure them.
+     * The program can detect between main NPC packages and special variant packages based on whether or not the character's internal name is in the package name.
+     * If a main NPC package is detected, you'll simply be asked whether or not you want the package to be reconfigured. Since all of MrSinister's packages are still needed, I'll choose the option for this each time. The alternative is to ignore it, which is not recommended. 
+     * If another NPC's packages are detected, you'll have the option to reconfigure and send to a new folder, delete, or skip. It's best to reconfigure and send, because the packages are still needed.
+   3. Lastly, I'll be asked about renaming MrSinister's data entries. This is necessary so that the compiler will recognize the files. 
+     * For npcstat entries, the compiler will detect if it belongs to this NPC or another special variant. If it belongs to a variant, you'll have the option to send it to another NPC's folder. Otherwise, you'll just get the option to rename it. 
+5. Once the compiler operations are done, I can close `projectCompiler.exe`.
+6. Next, I'll delete any animation files from `2. Default Assets - PSP\actors`, since we now know that the PSP can use the same animations as all other consoles.
+7. After this, I'll move any files that are specific to MrSinisterFinal from the `MrSinister` folder to the `MrSinisterFinal` folder:
+   * This includes his powerstyle, effects, loading screen, codex, and review_paths.
+   * I don't need to copy his skin, conversation portrait, or 3D head, since those will be copied through the Update Files script. 
+
+Once the files are all set up, they can be updated accordingly.
+1. Start `projectCompiler.exe` and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well. 
 
 </details>
 
