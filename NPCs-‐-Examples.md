@@ -56,29 +56,29 @@ The Anubite Greater is an NPC that has only standard variants (AnubiteGreater_a,
 
 1. Start `projectCompiler.exe` and go to "Set up a compileInfo.xml file."
 2. Anubite Greater is an NPC, so pick the "NPC" option.
-3. Navigate though the list to Anubite Greater's name, and then pick him. The program will state that there isn't a compileInfo.xml file for Anubite Greater, and that you will be walked through the creation process.
-   1. The first question is which consoles the character is on. Anubite Greater is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
-   2. Next, I'll be asked if Anubite Greater has any standard variants. He does, so I'll type Y for Yes.
-   3. Next, I'll be asked about various basic information about Anubite Greater.
+3. Navigate though the list to Anubite Greater's name (AnubiteGreater), and then pick him. The program will state that there isn't a compileInfo.xml file for Anubite Greater, and that you will be walked through the creation process.
+   1. The first question is which consoles the character is on. AnubiteGreater is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+   2. Next, I'll be asked if AnubiteGreater has any standard variants. He does, so I'll type Y for Yes.
+   3. Next, I'll be asked about various basic information about AnubiteGreater.
      * Since there are standard variants, the internal name is the same for all of them except for the suffix. The shared portion of the internal name is "anubitegreater", so I'll enter "anubitegreater" for the internal name. 
      * The skin number of the first variant (anubitegreater_a) is 5201.
-     * Anubite Greater does have a powerstyle, so I'll type Y for Yes, and then enter its name (ps_anubite_greater)
-     * Anubite Greater does not have a talents file, so I'll type N for No. 
-     * Anubite Greater does have an effects folder, so I'll type Y for Yes, and then enter its name (anub_g)
-     * Anubite Greater does have a sound file, so I'll type Y for Yes, and then enter its name (anub_l)
+     * AnubiteGreater does have a powerstyle, so I'll type Y for Yes, and then enter its name (ps_anubite_greater)
+     * AnubiteGreater does not have a talents file, so I'll type N for No. 
+     * AnubiteGreater does have an effects folder, so I'll type Y for Yes, and then enter its name (anub_g)
+     * AnubiteGreater does have a sound file, so I'll type Y for Yes, and then enter its name (anub_l)
    4. Next, I'll be asked for information about the variants.
-     * Anubite Greater does have an _a variant (anubitegreater_a), so I'll type Y for Yes. I'll then enter its skin number, 5201.
-     * Anubite Greater does have an _b variant (anubitegreater_b), so I'll type Y for Yes. I'll then enter its skin number, 5202.
-     * Anubite Greater does have an _c variant (anubitegreater_c), so I'll type Y for Yes. I'll then enter its skin number, 5203.
-     * Anubite Greater does not have an _d variant, so I'll type N for No.
-   5. I'll next be asked if Anubite Greater has any files that aren't modified and can be excluded from the PC build. 
-     * I'll enter the full path to each file, including folders and extensions. Anubite Greater has several: his animation file (`actors\52_anubite_greater.igb`) and 6 effects files: `effects\char\anub_g\p1_charge.xmlb`, `effects\char\anub_g\p1_impact.xmlb`, `effects\char\anub_g\p1_power.xmlb`, `effects\char\anub_g\p1_shot.xmlb`, `effects\char\anub_g\p2_charge.xmlb`, and `effects\char\anub_g\p2_power.xmlb`.
+     * AnubiteGreater does have an _a variant (anubitegreater_a), so I'll type Y for Yes. I'll then enter its skin number, 5201.
+     * AnubiteGreater does have an _b variant (anubitegreater_b), so I'll type Y for Yes. I'll then enter its skin number, 5202.
+     * AnubiteGreater does have an _c variant (anubitegreater_c), so I'll type Y for Yes. I'll then enter its skin number, 5203.
+     * AnubiteGreater does not have an _d variant, so I'll type N for No.
+   5. I'll next be asked if AnubiteGreater has any files that aren't modified and can be excluded from the PC build. 
+     * I'll enter the full path to each file, including folders and extensions. AnubiteGreater has several: his animation file (`actors\52_anubite_greater.igb`) and 6 effects files: `effects\char\anub_g\p1_charge.xmlb`, `effects\char\anub_g\p1_impact.xmlb`, `effects\char\anub_g\p1_power.xmlb`, `effects\char\anub_g\p1_shot.xmlb`, `effects\char\anub_g\p2_charge.xmlb`, and `effects\char\anub_g\p2_power.xmlb`.
        * In the old compiler, it was possible to exclude an entire folder from the PC build. This is no longer possible because of how Python handles folders vs files, but luckily NPCs rarely have very many files. 
      * In between each file, I'll type Y for Yes to add the next one.
      * After entering the last file, I'll type N for No, since he has no other unmodified files.
-   6. I'll be asked if Anubite Greater shares any files with a special variant. He doesn't, so I'll type N for No.
-   7. Next, I'll be asked if Anubite Greater is in any maps.
-     * Variants of Anubite Greater are found in 4 maps: egypt2 (_a and _b), egypt4 (_a), and bonus5 (_b). Since he is in maps, I'll type Y for Yes. 
+   6. I'll be asked if AnubiteGreater shares any files with a special variant. He doesn't, so I'll type N for No.
+   7. Next, I'll be asked if AnubiteGreater is in any maps.
+     * Variants of AnubiteGreater are found in 4 maps: egypt2 (_a and _b), egypt4 (_a), and bonus5 (_b). Since he is in maps, I'll type Y for Yes. 
      * For each map, I'll type just the map's name, and not any of the folders it's in. For instance, for egypt2, I'll just type "egypt2" and not "act5\egypt\egypt2". 
      * Each map allows you to pick which variant is in that map. Only one variant can be picked per map. Anubite Greater has 2 variants in egypt2, so I'll enter egypt2 twice. The first time, I'll pick the a variant. The second time, I'll pick the b variant. 
      * Between each map, I'll type Y for Yes to add the next map.
@@ -89,9 +89,9 @@ The Anubite Greater is an NPC that has only standard variants (AnubiteGreater_a,
    2. Next, I'll be asked about the old .fb.cfg files. 
      * The program now uses the Raven-Formats FB tools, which use .xml files to define the packages. The program will help you reconfigure them.
      * The program can detect between main NPC packages and special variant packages based on whether or not the character's internal name is in the package name.
-     * If a main NPC package is detected, you'll simply be asked whether or not you want the package to be reconfigured. Since all of Anubite Greater's packages are still needed, I'll choose the option for this each time. The alternative is to ignore it, which is not recommended. Anubite Greater only has his own packages, and no other special variant's, so they are the only ones I'll be asked about. 
-   3. Lastly, I'll be asked about renaming Anubite Greater's data entries. This is necessary so that the compiler will recognize the files. 
-     * For npcstat entries, the compiler will detect if it belongs to this NPC or another special variant. Anubite Greater has entries for each variant, and the compiler is able to detect them based on the name, so you'll only be asked to rename them. 
+     * If a main NPC package is detected, you'll simply be asked whether or not you want the package to be reconfigured. Since all of AnubiteGreater's packages are still needed, I'll choose the option for this each time. The alternative is to ignore it, which is not recommended. AnubiteGreater only has his own packages, and no other special variant's, so they are the only ones I'll be asked about. 
+   3. Lastly, I'll be asked about renaming AnubiteGreater's data entries. This is necessary so that the compiler will recognize the files. 
+     * For npcstat entries, the compiler will detect if it belongs to this NPC or another special variant. AnubiteGreater has entries for each variant, and the compiler is able to detect them based on the name, so you'll only be asked to rename them. 
 5. Once the compiler operations are done, I can close `projectCompiler.exe`.
 6. Lastly, I'll delete any animation files from `2. Default Assets - PSP\actors`, since we now know that the PSP can use the same animations as all other consoles.
 
