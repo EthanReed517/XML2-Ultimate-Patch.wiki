@@ -38,11 +38,11 @@ This example will walk through how to set up a brand new folder for a playable c
      * After the last one, I'll type N for No, since he has no other unmodified files.
    8. I'll be asked if Cyclops shares any files with an NPC.
      * Cyclops does share files with two NPCs: Simple Cyclops (cyclopssimple), his hub NPC variant, and Sinister Cyclops (sin_cyc), the version that you fight in the Infinite Factory. Sinister Cyclops has a different skin number than regular Cyclops, but the compiler supports this, so it's possible to set him up. Cyclops does have one other NPC variants (MoCap Cyclops/cyclops_mc), but he doesn't have any shared files with the playable version of Cyclops. I'll type Y for Yes at this question.
-     * The first NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     * The first NPC's folder name is "CyclopsSimple," since that's a good descriptor of him.
      * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Simple Cyclops uses a different number. He doesn't, so I'll type N for no.
      * After the last file, I'll type N for No, because there are no other files shared with this NPC.
      * There is another NPC to add, so I'll type Y for Yes when asked if there are any more NPCs.
-     * Cyclops shares 3 files with this NPC: a skin (`actors\0104.igb`), a conversation portrait (`hud\hud_head_0104.igb`), and a 3D head (`ui\hud\characters\0104.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Sinister Cyclops uses a different number. He does, so I'll type Y for Yes. For the new name of the skin and 3D head, I'll type "0100", and for the conversation portrait, I'll type "hud_head_0100".
+     * Cyclops shares 3 files with Sin_Cyc: a skin (`actors\0104.igb`), a conversation portrait (`hud\hud_head_0104.igb`), and a 3D head (`ui\hud\characters\0104.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Sinister Cyclops uses a different number. He does, so I'll type Y for Yes. For the new name of the skin and 3D head, I'll type "0100", and for the conversation portrait, I'll type "hud_head_0100".
      * After the last file, I'll type N for No, because there are no other files shared with this NPC.
      * Then, I'll type N for No again, because Cyclops doesn't share files with any other NPCs.
    9. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to proceed.
@@ -125,7 +125,7 @@ Cyclops was previously set up in the X2UP when the old compiler format was used.
      * After the last one, I'll type N for No, since he has no other unmodified files.
    8. I'll be asked if Cyclops shares any files with an NPC.
      * Cyclops does share files with two NPCs: Simple Cyclops (cyclopssimple), his hub NPC variant, and Sinister Cyclops (sin_cyc), the version that you fight in the Infinite Factory. Sinister Cyclops has a different skin number than regular Cyclops, but the compiler supports this, so it's possible to set him up. Cyclops does have one other NPC variants (MoCap Cyclops/cyclops_mc), but he doesn't have any shared files with the playable version of Cyclops. I'll type Y for Yes at this question.
-     * The first NPC's folder name is "Simple Cyclops," since that's a good descriptor of him.
+     * The first NPC's folder name is "CyclopsSimple," since that's a good descriptor of him.
      * Cyclops shares 3 files with this NPC: his skin (`actors\0101.igb`), his conversation portrait (`hud\hud_head_0101.igb`), and his 3D head (`ui\hud\characters\0101.igb`). Between each, I type Y for Yes to add another file. For skins, conversation portraits, and 3D heads (which are the only files in this case), I'll be asked if Simple Cyclops uses a different number. He doesn't, so I'll type N for no.
      * After the last file, I'll type N for No, because there are no other files shared with this NPC.
      * There is another NPC to add, so I'll type Y for Yes when asked if there are any more NPCs.
