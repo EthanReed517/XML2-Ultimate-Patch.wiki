@@ -3,7 +3,7 @@ This page contains examples of different types of NPC operations for the X2UP. F
 Many NPC operations depend on whether or not the NPC has variants. See the page [NPCs - Variant Information](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Variant-Information) for more information on what variants are, and the difference between standard and special variants.
 
 # Setting Up a New NPC
-Currently, there shouldn't be any need to create a new NPC folder, since all existing NPCs have folders already. However, special variants need to have new folders created. This will be covered below, in "Converting an NPC from the Old X2UP Compiler Format."
+Currently, there shouldn't be any need to create a new NPC folder, since all existing NPCs have folders already. However, special variants need to have new folders created. This will be covered below, in "Converting an NPC from the Old X2UP Compiler Format." If there is a need to create a completely new NPC, I can add additional documentation for that.
 
 # Converting an NPC from the Old X2UP Compiler Format
 ## NPC without Variants
