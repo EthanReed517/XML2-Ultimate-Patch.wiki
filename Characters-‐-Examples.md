@@ -175,7 +175,7 @@ Once the files are all set up, they can be updated accordingly.
 </details>
 
 # Modifying a Character
-## Developing a new character.
+## Developing a new character
 This example will show how to work on a custom character from scratch after their folder has been set up. This will focus on the file layout rather than the actual intricacies of creating a character, as that's too complicated for this tutorial. I won't use a specific character for this example, because I would basically just be listing out a bunch of files and their destinations. Instead, I'll provide a more general overview of the process and which functions are used within it. If a more detailed tutorial is needed, I can build one out.
 
 <details>
