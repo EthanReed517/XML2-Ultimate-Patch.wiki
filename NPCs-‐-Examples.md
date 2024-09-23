@@ -12,7 +12,39 @@ Banshee is an NPC that has neither standard nor special variants. He's just a si
 <details>
 <summary>Expand to see steps</summary>
 
-Info coming soon!
+1. Start `projectCompiler.exe` and go to "Set up a compileInfo.xml file."
+2. Banshee is an NPC, so pick the "NPC" option.
+3. Navigate though the list to Banshee's name, and then pick him. The program will state that there isn't a compileInfo.xml file for Banshee, and that you will be walked through the creation process.
+   1. The first question is which consoles the character is on. Banshee is on all of the game's consoles, so I'll pick them all by navigating with the arrow keys, pressing Space on each to highlight them, and then Enter after all 5 are highlighted.
+   2. Next, I'll be asked if Banshee has any standard variants. He doesn't, so I'll type N for No. 
+   3. Next, I'll be asked about various basic information about Banshee.
+     * Banshee's internal name is "banshee."
+     * Banshee's skin number is 1601.
+     * He does not have a powerstyle, talents file, effects folder, or sound file, so I'll type N for all of those.
+   4. I'll next be asked if Banshee has any files that aren't modified and can be excluded from the PC build. 
+     * I'll enter the full path to each file, including folders and extensions. Banshee only has one: his animations (`actors\16_banshee.igb`).
+     * After entering the file, I'll type N for No, since he has no other unmodified files.
+   5. I'll be asked if Banshee shares any files with a special variant. He doesn't, so I'll type N for No.
+   6. Next, I'll be asked if Banshee is in any maps.
+     * Banshee is in 4 maps: genosha5 (which I think is an error, so I'll skip that for now), mansion1, pens3, and sewers2. Since he is in maps, I'll type Y for Yes. 
+     * For each map, I'll type just the map's name, and not any of the folders it's in. For instance, for mansion1, I'll just type "mansion1" and not "act4\mansion\mansion1".
+     * Between each map, I'll type Y for Yes to add the next map.
+     * After the final map, I'll type N for No, since he isn't in any more maps. 
+   7. Lastly, I'll get an announcement that the `compileInfo.xml` file was created, and that I can press Enter to return to the main menu. 
+4. However, Banshee has some old format files from the old compiler. The program will automatically detect these and help you resolve them.
+   1. First, I'll be asked about the old compiler files: `compile.bat`, `compile.ini`, `PCUnmodified.cfg`, `specialCompile.bat`, `update.bat`, `updateMaps.cfg`, and the `0. Simple Compilers` folder. For each, I'll be asked to confirm if they can be removed. None of them are needed anymore, so I'll type Y for Yes on all of them.
+   2. Next, I'll be asked about the old .fb.cfg files. 
+     * The program now uses the Raven-Formats FB tools, which use .xml files to define the packages. The program will help you reconfigure them.
+     * The program can detect between playable character and NPC packages based on whether or not the character's internal name is in the package name.
+     * If a character package is detected, you'll simply be asked whether or not you want the package to be reconfigured. Since all of Banshee's character packages are still needed, I'll choose the option for this each time. The alternative is to ignore it, which is not recommended. Banshee only has his own packages, and no other special variant's, so they are the only ones I'll be asked about. 
+   3. Lastly, I'll be asked about renaming Banshee's data entries. This is necessary so that the compiler will recognize the files. 
+     * For npcstat entries, the compiler will detect if it belongs to this NPC or another special variant. Banshee only has the one entry for himself, so I'll just be asked if I want to rename it. 
+5. Once the compiler operations are done, I can close `projectCompiler.exe`.
+6. Lastly, I'll delete any animation files from `2. Default Assets - PSP\actors`, since we now know that the PSP can use the same animations as all other consoles.
+
+Once the files are all set up, they can be updated accordingly.
+1. Start `projectCompiler.exe` and navigate to the "Update Files" menu option.
+2. Press Enter on this menu option, and then the update process will begin. It will go through all files that are able to be updated. If any errors are detected, you'll be notified. Once all updating is complete, you'll be notified as well. 
 
 </details>
 
