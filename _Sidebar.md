@@ -16,3 +16,8 @@
 - [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure)
 - [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Operations)
 - [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Examples)
+
+### General Data Files
+- [Folder Sturcture](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Folder-Structure)
+- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Operations)
+- [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Examples)
