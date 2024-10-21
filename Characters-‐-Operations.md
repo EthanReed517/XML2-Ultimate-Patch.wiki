@@ -56,7 +56,7 @@ If a folder with this name already exists, you will be asked to pick a different
 </details>
 
 # Setting Up a `compileInfo.xml` File
-The `compileInfo.xml` file is an important file for the compiler process, as it tells the compiler lots of important information about the character. Here's how to set one up (which includes creating a new one and updating an existing one:
+The `compileInfo.xml` file is an important file for the compiler process, as it tells the compiler lots of important information about the character. Here's how to set one up (which includes creating a new one and updating an existing one):
 
 <details>
 <summary>Expand to see steps</summary>
