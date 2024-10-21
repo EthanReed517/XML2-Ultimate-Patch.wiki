@@ -1,5 +1,7 @@
 This page covers all operations related to general data files in the XML2 Ultimate Patch.
-* If setting up a completely new data file, follow 
+* If setting up a completely new data file, follow "Setting Up Folders" and "Setting Up a `compileInfo.xml` File"
+* If updating an existing data file, follow "Modifying General Data Files" and "Setting Up a `compileInfo.xml` File"
+* After modifying any data file, follow "Updating General Data File Files"
 
 # Setting Up Folders
 The compiler has built-in functionality to set up a general data file folder for you. This is only needed when first setting up a new general data file. If a general data file already has a folder, this step can be skipped. Here's how to do it:
