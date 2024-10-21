@@ -6,18 +6,8 @@
 - [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler)
 - [New Package Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/New-Package-Structure)
 
-### Playable Characters
-- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Folder-Structure)
-- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Operations)
-- [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Characters-%E2%80%90-Examples)
-
-### NPCs
-- [Variant Information](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Variant-Information)
-- [Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Folder-Structure)
-- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Operations)
-- [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs-%E2%80%90-Examples)
-
-### General Data Files
-- [Folder Sturcture](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Folder-Structure)
-- [Operations](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Operations)
-- [Examples](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Examples)
+### Asset Pages
+- [Playable Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Playable-Characters)
+- [System Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/System-Characters)
+- [NPCs](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs)
+- [General Data Files](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files)
