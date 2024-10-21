@@ -9,6 +9,7 @@ The compiler, projectCompiler.exe, is the main compiler program for this project
      * NPC files to maps that they use
      * NPC files to any [special variants](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPC-Variant-Information) they use
      * Data entries to the data files
+   * This feature assembles data entries into the resulting data files.
    * This feature also validates the compileInfo.xml file and other files for that asset.
    * This feature is also automatically run before compiling.
 * Set up a compileInfo.xml File
@@ -21,7 +22,5 @@ The compiler, projectCompiler.exe, is the main compiler program for this project
      * An option to decompile assets for each console will be given.
      * Blank data file entries will be set up for the asset if needed.
      * Upon completion of the folder setup, a compileInfo.xml file will be set up. 
-* Decompile sounds
-   * This is a feature that was going to be implemented to decompile sound files. However, it's not going to be used right now, because we decided that it's not needed. The feature is going to stay in place though, just so that I don't lose the code that I worked on in case it's needed again.
 * Exit
    * This feature is used to exit the compiler.
