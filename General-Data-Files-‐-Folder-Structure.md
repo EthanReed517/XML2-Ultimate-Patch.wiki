@@ -6,7 +6,7 @@ This is what the structure should be within each general data file folder:
 <details>
 <summary>Expand to see summary</summary>
 
-* `1. Base Assets`
+* `1. Base Assets`: within the applicable sub-folder, the common version of the data file. If the file is made up of entries, there won't be a data file here, and the files will be in the console-specific files instead.
    * `1. Data Entries`: If applicable, any entries used to make the file. They are usually sent out from other asset folders.
 * `2. Default Assets - GameCube`: within the applicable sub-folder, the GameCube version of the data file. If the file is made up of entries, this will be automatically generated when the "Update Files" option is run. Otherwise, this is added manually.
 * `2. Default Assets - PC`: within the applicable sub-folder, the PC version of the data file. If the file is made up of entries, this will be automatically generated when the "Update Files" option is run. Otherwise, this is added manually.
