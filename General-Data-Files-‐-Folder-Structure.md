@@ -1,7 +1,7 @@
 General Data Files can be found in the `3. General Data Files` folder. Each general data file will have their own folder there, named after themselves. These folders are created using the built-in folder creation tool of `projectCompiler.exe`. 
 
 # Folder Structure
-This is what the structure should be within each character folder:
+This is what the structure should be within each general data file folder:
 
 <details>
 <summary>Expand to see summary</summary>
