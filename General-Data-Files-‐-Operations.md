@@ -76,6 +76,12 @@ Modifying general data files refers to adding, replacing, or removing a general 
 * When adding files, be sure to add them to the appropriate place per the [General Data Files - Folder Structure](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files-%E2%80%90-Folder-Structure) page. 
 * Data files should always stay decompiled rather than compiled.
 * If new entries are added for a file (whether manually or through the Update Files option), it's not necessary to manually incorporate them into the file. However, the `compileInfo.xml` file should be updated to reflect this change, and then the file will be updated when the Update Files option is used (see below).
+   * For some files, the order of the entries matters. Even though the compiler can set up the list of entries, it doesn't control their order. To avoid disruption to the order, it's best to modify the `compileInfo.xml` file manually to add or change entries. Look out for any `compileInfo.xml` files that have comments, as those will indicate that the order of the entries matters.
+
+```xml
+<!-- xml comments look like this -->
+```
+
 * After making changes to files, it's a good idea to update the general data file's files. See "Updating General Data File Files," below, for more information.
 
 </details>
