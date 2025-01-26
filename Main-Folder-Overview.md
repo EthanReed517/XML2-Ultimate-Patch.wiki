@@ -19,6 +19,7 @@ This is an overview of the main folders in the project.
 - `4. Menus`: This folder contains one folder for each in-game menu. The folders are named after the menu package's name. This includes the permanent pacakge.
 - `5. Maps`: This folder contains one folder for each in-game map. The folders are named after the map's map/package name.
 - `6. General Sounds`: This folder contains any common sound files (`x_voice.zss` and `x_common.zsm`).
+- `paths.ini`: A personal file where you can set up default paths for certain operations. For information on how to set this file up, see "Setting Up the `paths.ini` File", below. This file is listed in the `.gitignore` file, so it won't be saved to GitHub.
 - `projectCompiler.exe`: The main compiler for the project. See [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler) for more information.
 - `settings.ini`: The compiler's settings. These shouldn't be changed unless a new package mod needs to be added.
 - `Xmen2.exe`: The updated XML2 PC exe. 
@@ -41,5 +42,29 @@ The folder structure has changed slightly from older versions of the compiler. H
 - Most sounds no longer have a separate folder, although common sounds are now in `6. General Sounds` instead of `8. Sounds`. 
    - "Out of x_voice" sounds are now in `0. Sounds - Out of x_voice` instead of `7. Sounds - Out of x_voice`
 - Screenshots are now in `0. Screenshots` instead of `10. Screenshots`. 
+
+</details>
+
+# Setting Up the `paths.ini` File
+`paths.ini` is a file that stores pre-populated paths to speed up operations.
+
+<details>
+<summary>Expand to see differences</summary>
+
+First, create a file called `paths.ini` in the main folder. The contents should look like this:
+```ini
+[settings]
+pcFiles=C:\Games\Activision\X-Men Legends 2
+fbFiles=C:\Users\ethan\Desktop\FB Files
+mo2Folder=C:\Users\ethan\Desktop\Marvel Mods\Mod Organizer 2\XML2\mods\XML2 Ultimate Patch Alpha 0.5.0
+```
+
+The values are as follows:
+* The value for `pcFiles` is the folder where your XML2 game is installed. 
+* The value for `fbFiles` is any folder where you want to store FB files when uploading files.
+   * Within this folder, you can create folders for each console (`GameCube`, `PS2`, `PSP`, or `Xbox`). Within each folder, the relevant console-specific FB file(s) can be placed prior to uploading that specific asset.
+* The value for `mo2Folder` is any folder where you want to send files after compiling them for the PC. 
+
+Any of these values can instead be `None` if you don't want to pre-populate them.
 
 </details>
