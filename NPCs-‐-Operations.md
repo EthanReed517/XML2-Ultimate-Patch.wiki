@@ -106,7 +106,15 @@ Each option will tell you what to enter, and it will also validate your answer t
    * If the file is a skin, conversation portrait, or 3D head, you'll be asked if the number is different for the special variant. If this is the case, then the type Y for Yes, and then the updated name of the file without folders or extensions. If this is not the case, type N for No, and the file will use the same number for the NPC. Generally, special variants do not have different numbers for the same file.
    * After each file, you'll be given the option to enter an additional file. Enter as many as needed.
    * After each NPC, you'll be given the option to enter additional NPCs. Enter as many as needed.
-9. If any files from the old compiler are detected, you'll be given the option to update them. See "Converting Old Style NPCs," below, for more information on this.
+9. Finally, you'll be asked which maps the character is in. 
+   * First you'll be asked if the character is in any maps. Press Y for yes and N for No.
+   * Next, enter the name of the first map that the character appears in.
+   * If the character has variants, you'll be asked which variant is in the map. If multiple variants are in the same map, just enter the map name multiple times, and choose a different variant each time.
+   * Next, you'll have the option to pick how the character is used in the map.
+     * "(character) appears physically in this map and has a conversation": choose this option if the character appears physically in the map and is also part of a conversation. Most option, this is used by bosses and allies.
+     * "(character) only appears physically in this map": choose this option if the character appears physically in the map but is not part of a conversation. Most often, minion characters have this option.
+     * "(character) only appears in conversations in this map": choose this option if the character appears in a conversation in this map, but does not appear physically. Most often, this is for NPCs without a skin (such as the menu NPC), or for NPCs that are contacting you over a radio or similar.
+10. If any files from the old compiler are detected, you'll be given the option to update them. See "Converting Old Style NPCs," below, for more information on this.
 
 </details>
 
