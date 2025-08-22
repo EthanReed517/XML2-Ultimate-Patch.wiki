@@ -11,3 +11,5 @@
 - [System Characters](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/System-Characters)
 - [NPCs](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs)
 - [General Data Files](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files)
+- [Menus](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Menus)
+- [Maps](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Maps)
