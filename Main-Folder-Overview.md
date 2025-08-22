@@ -11,20 +11,21 @@ This is an overview of the main folders in the project.
 - `1. Playable Characters`: This folder contains one folder for each playable character in the X2UP or package mods, or any solo playable characters being developed in the X2UP workspace (if applicable).
    - For specific information on playable characters folders, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Playable-Characters).
 - `1. System Characters`: A folder for Defaultman. He's the only "system character". I separated him out just to allow for him to have a less complicated compileInfo file.
-   - For specific information on NPCs, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/System-Characters).
+   - For specific information on System Characters, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/System-Characters).
 - `2. NPCs`: This folder contains one folder for each NPC in the X2UP. 
    - For specific information on NPCs, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/NPCs).
 - `3. General Data Files`: This folder contains one folder for each common data file that is either loose in the data folder, made up of character-specific entries, or found in multiple packages.
    - For specific information on General Data Files, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files).
+- `3. General Models`: This folder contains one folder for each custom model that's found in multiple maps or menus but doesn't come from a character.
 - `4. Menus`: This folder contains one folder for each in-game menu. The folders are named after the menu package's name. This includes the permanent pacakge.
    - For specific information on Menus, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Menus).
 - `5. Maps`: This folder contains one folder for each in-game map. The folders are named after the map's map/package name.
    - For specific information on Maps, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Maps).
 - `6. General Sounds`: This folder contains any common sound files (`x_voice.zss` and `x_common.zsm`).
+- `9. Misc Loose Files`: This folder contains any loose files that don't have a home elsewhere, like the updated exe for the PC version.
 - `paths.ini`: A personal file where you can set up default paths for certain operations. For information on how to set this file up, see "Setting Up the `paths.ini` File", below. This file is listed in the `.gitignore` file, so it won't be saved to GitHub.
 - `projectCompiler.exe`: The main compiler for the project. See [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler) for more information.
 - `settings.ini`: The compiler's settings. These shouldn't be changed unless a new package mod needs to be added.
-- `Xmen2.exe`: The updated XML2 PC exe. 
 
 </details>
 
@@ -39,8 +40,7 @@ The folder structure has changed slightly from older versions of the compiler. H
 - Folders in `2. NPCs` are now named after the NPC's internal name.
 - `3. General Data Files` no longer contains the permanent packages, and they're now in the Menus.
 - Folders in `4. Menus` are now named after the menu's package name.
-- Folders in `5. Maps` are now named after the menu's map/package name, and are no longer in folders for the acts.
-- `6. Common Models` is no longer used.
+- Folders in `5. Maps` are now named after the map's map/package name, and are no longer in folders for the acts.
 - Most sounds no longer have a separate folder, although common sounds are now in `6. General Sounds` instead of `8. Sounds`. 
    - "Out of x_voice" sounds are now in `0. Sounds - Out of x_voice` instead of `7. Sounds - Out of x_voice`
 - Screenshots are now in `0. Screenshots` instead of `10. Screenshots`. 
