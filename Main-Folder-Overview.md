@@ -17,7 +17,9 @@ This is an overview of the main folders in the project.
 - `3. General Data Files`: This folder contains one folder for each common data file that is either loose in the data folder, made up of character-specific entries, or found in multiple packages.
    - For specific information on General Data Files, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/General-Data-Files).
 - `4. Menus`: This folder contains one folder for each in-game menu. The folders are named after the menu package's name. This includes the permanent pacakge.
+   - For specific information on Menus, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Menus).
 - `5. Maps`: This folder contains one folder for each in-game map. The folders are named after the map's map/package name.
+   - For specific information on Maps, see [their page](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/Maps).
 - `6. General Sounds`: This folder contains any common sound files (`x_voice.zss` and `x_common.zsm`).
 - `paths.ini`: A personal file where you can set up default paths for certain operations. For information on how to set this file up, see "Setting Up the `paths.ini` File", below. This file is listed in the `.gitignore` file, so it won't be saved to GitHub.
 - `projectCompiler.exe`: The main compiler for the project. See [The Compiler](https://github.com/EthanReed517/XML2-Ultimate-Patch/wiki/The-Compiler) for more information.
